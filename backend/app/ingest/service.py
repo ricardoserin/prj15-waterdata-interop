@@ -35,6 +35,11 @@ class Options:
     unit: str | None = None
     variable: str | None = None
     fixed_variable: str | None = None
+    # Convenciones declaradas por fuente (corrección FON-01).
+    date_format: str = "ISO8601"
+    timezone: str | None = None
+    decimal_separator: str = "."
+    thousands_separator: str | None = None
 
 
 def _options(mapping: dict) -> Options:
@@ -50,6 +55,10 @@ def _options(mapping: dict) -> Options:
         unit=mapping.get("unit") or None,
         variable=mapping.get("variable") or None,
         fixed_variable=(mapping.get("fixed_variable") or "").upper() or None,
+        date_format=mapping.get("date_format") or "ISO8601",
+        timezone=mapping.get("timezone") or None,
+        decimal_separator=mapping.get("decimal_separator") or ".",
+        thousands_separator=mapping.get("thousands_separator") or None,
     )
 
 
@@ -188,7 +197,7 @@ def _process(db, frame, options: Options, source: Source, checksum: str, filenam
             continue
 
         raw_date = record.get(options.date)
-        moment = normalize.parse_date(raw_date)
+        moment = normalize.parse_date(raw_date, options.date_format, options.timezone)
         if moment is None:
             rule = "fecha_vacia" if str(raw_date or "").strip() == "" else "fecha_invalida"
             findings.append(_finding(index, rule, f"Fecha no interpretable: «{raw_date}».", column=options.date))
@@ -200,7 +209,7 @@ def _process(db, frame, options: Options, source: Source, checksum: str, filenam
             continue
 
         raw_value = record.get(options.value)
-        number = normalize.parse_number(raw_value)
+        number = normalize.parse_number(raw_value, options.decimal_separator, options.thousands_separator)
         if number is None:
             rule = "valor_vacio" if str(raw_value or "").strip() == "" else "valor_no_numerico"
             findings.append(_finding(index, rule, f"Valor no numérico: «{raw_value}».", column=options.value))
@@ -208,9 +217,13 @@ def _process(db, frame, options: Options, source: Source, checksum: str, filenam
             continue
 
         unit = record.get(options.unit) if options.unit else None
-        converted, factor, rule = normalize.convert(number, unit, variable.canonical_unit)
+        require_unit = normalize.requires_unit(variable.canonical_unit)
+        converted, factor, rule = normalize.convert(number, unit, variable.canonical_unit, require_unit=require_unit)
         if converted is None:
-            findings.append(_finding(index, "unidad_incompatible", f"No se puede convertir «{unit}» a «{variable.canonical_unit}»."))
+            if rule == "unidad_requerida":
+                findings.append(_finding(index, "unidad_requerida", f"La unidad es obligatoria para «{variable.code}» (escala variable); se omitió."))
+            else:
+                findings.append(_finding(index, "unidad_incompatible", f"No se puede convertir «{unit}» a «{variable.canonical_unit}»."))
             rejected += 1
             continue
 
