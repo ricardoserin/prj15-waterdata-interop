@@ -1,0 +1,26 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+node_modules/
+frontend/dist/
+.ruff_cache/
+*.tsbuildinfo
+
+# Respaldos y artefactos grandes (no versionar)
+*.zip
+*.dump
+*.tar.gz
+*.sql
+
+# Directorios de trabajo temporal y de revisión
+_work/
+.tmp-verify/
+_extras/
+
+# Configuración local
+config/sources.local.yaml
+docs/

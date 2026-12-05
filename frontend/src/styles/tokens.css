@@ -1,0 +1,56 @@
+/*
+ * Sistema visual — "carta hidrográfica"
+ * Papel de levantamiento frío, tinta de cuenca, azul de hidrografía y rojo de límite normativo (ECA).
+ * El tramado diagonal ocre se reserva para dato sintético o no verificado: en cartografía denota lo provisional.
+ */
+:root {
+  --paper: #f2f4f1;
+  --surface: #ffffff;
+  --surface-sunk: #e8ece8;
+  --ink: #18262e;
+  --ink-2: #4a5a63;
+  --ink-3: #6f7d84;
+  --rule: #d5dbd6;
+  --rule-strong: #aeb8b2;
+
+  --river: #1f6a86;
+  --river-strong: #154e64;
+  --river-wash: #e3eff3;
+  --norm: #b4421f;
+  --norm-wash: #f7e6df;
+  --ok: #2f7d62;
+  --ok-wash: #e1f0e9;
+  --ochre: #a86f16;
+  --ochre-wash: #f6e8cd;
+
+  --sidebar: #18262e;
+  --sidebar-ink: #d7e0e3;
+  --sidebar-dim: #8fa1a8;
+  --sidebar-active: #24363f;
+
+  --hatch: repeating-linear-gradient(135deg, var(--ochre-wash) 0 6px, #fffaf0 6px 12px);
+
+  --font-body: "Barlow", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Barlow Semi Condensed", "Barlow", "Arial Narrow", sans-serif;
+
+  /* Escala modular 1.25 sobre 16 px */
+  --fs-xs: 0.8rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5625rem;
+  --fs-2xl: 1.953rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-s: 3px;
+  --radius-m: 6px;
+  --focus: 0 0 0 3px rgba(31, 106, 134, 0.35);
+  --sidebar-w: 248px;
+}

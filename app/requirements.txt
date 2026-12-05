@@ -1,0 +1,9 @@
+# Aplicación Streamlit (capa de presentación). El backend concentra reglas y permisos.
+streamlit==1.41.1
+httpx==0.28.1
+matplotlib==3.9.4
+plotly>=5,<7
+openpyxl==3.1.5
+pandas==2.2.3
+numpy==2.2.6
+pytest==8.3.4

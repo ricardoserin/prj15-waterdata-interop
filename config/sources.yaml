@@ -1,0 +1,54 @@
+# Convenciones por fuente (corrección FON-01: declarar, no inferir)
+#
+# Cada perfil declara cómo interpretar fechas, números, zona horaria y unidades
+# ANTES de la normalización, para eliminar los tres errores semánticos
+# documentados en el banco de pruebas: (1) intercambio día/mes en fechas ISO,
+# (2) separador de miles hispano leído como decimal, (3) hora local como UTC.
+#
+# El flujo de ingesta debe leer este perfil en el mapeo de cada lote en lugar de
+# inferir las convenciones a partir de cada valor aislado.
+
+version: 1
+
+sources:
+  sintetico_formato_a:
+    descripcion: "Fecha ISO 8601 y punto decimal; unidades canónicas"
+    date_format: ISO8601          # aaaa-mm-dd · parseo ESTRICTO, sin heurística día-primero
+    decimal_separator: "."
+    thousands_separator: null
+    timezone: null
+
+  sintetico_formato_b:
+    descripcion: "Fecha dd/mm/aaaa; coma decimal y punto como separador de miles"
+    date_format: DDMMYYYY
+    decimal_separator: ","
+    thousands_separator: "."
+    timezone: null
+    units:
+      metales: ug/L
+      conductividad: mS/cm
+      turbidez: NTU
+
+  sintetico_formato_c:
+    descripcion: "Fecha dd/mm/aaaa con hora local de Lima (10:00 UTC-5) sin zona"
+    date_format: DDMMYYYY
+    decimal_separator: "."
+    thousands_separator: null
+    timezone: America/Lima        # 10:00 local = 15:00 UTC
+
+  gemstat_croatia:
+    descripcion: "GFQA v3 (Zenodo) · DBO mensual en superficie · CC BY 4.0"
+    date_format: ISO8601
+    decimal_separator: "."
+    thousands_separator: null
+    timezone: UTC
+    unit_required: true           # DBO en mg/L
+
+  oefa_eae:
+    descripcion: "OEFA · evaluaciones ambientales tempranas · datosabiertos.gob.pe"
+    date_format: DDMMYYYY
+    decimal_separator: "."
+    thousands_separator: null
+    timezone: America/Lima
+    unit_required: true           # metales: exigir µg/L vs mg/L explícito
+    coordinate_projection: "EPSG:4326 (reproyectado desde UTM)"

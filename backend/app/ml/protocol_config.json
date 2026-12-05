@@ -1,0 +1,38 @@
+{
+  "seed": 20251107,
+  "target": "DBO5",
+  "threshold_mg_l": 15.0,
+  "split": { "train": 0.70, "val": 0.15, "test": 0.15 },
+  "cv": {
+    "primary": "TimeSeriesSplit(n_splits=5)",
+    "nested": "StratifiedGroupKFold(5 x 3, grupos=estacion)"
+  },
+  "optuna": {
+    "sampler": "TPE",
+    "pruner": "median",
+    "trials": 20,
+    "objective": "average_precision",
+    "direction": "maximize",
+    "train_only": "70%"
+  },
+  "stopping": {
+    "mlp": "early_stopping (n_iter_no_change=15, max_iter=800)",
+    "arboles": "n_estimators_fixed",
+    "lineales_svm": "convergencia / max_iter",
+    "registro": "stop_reason por ejecucion"
+  },
+  "multicriteria": {
+    "weights": { "ap": 0.6, "stability": 0.15, "efficiency": 0.10, "interpretability": 0.15 },
+    "interpretability": {
+      "Regresion logistica": 1.0,
+      "Random Forest": 0.7,
+      "XGBoost": 0.6,
+      "LightGBM": 0.6,
+      "SVM": 0.5,
+      "MLP": 0.3,
+      "Hibrido A · soft voting": 0.4,
+      "Hibrido B · stacking": 0.3
+    }
+  },
+  "_nota": "Las fichas por modelo (parametros iniciales y espacios Optuna) se sirven en GET /api/ml/models y viven en app/ml/specs.py."
+}

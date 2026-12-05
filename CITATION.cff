@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si este software te resulta útil, cítalo como se indica a continuación."
+title: "Interop Ambiental — PRJ-15: infraestructura interoperable de datos ambientales con IA explicable"
+type: software
+authors:
+  - family-names: "Serin Nery"
+    given-names: "Elmer Ricardo"
+    orcid: "https://orcid.org/0000-0003-3860-9850"
+  - family-names: "Melgarejo Chavez"
+    given-names: "Emilia Isabel"
+    orcid: "https://orcid.org/0009-0001-0728-0610"
+keywords:
+  - "interoperabilidad"
+  - "calidad del agua"
+  - "FAIR"
+  - "aprendizaje automático"
+  - "linaje de datos"
+  - "cuencas hidrográficas"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-05"

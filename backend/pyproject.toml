@@ -1,0 +1,23 @@
+[project]
+name = "interop-ambiental-backend"
+version = "0.1.0"
+description = "PRJ-15 · Infraestructura interoperable de datos ambientales con IA explicable — API"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+  "slow: pruebas lentas (semilla completa)",
+]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B008", "UP046"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "tests"]

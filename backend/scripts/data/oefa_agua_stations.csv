@@ -1,0 +1,300 @@
+code,name,lat,lon,altitude_m,basin,water_body,region
+OEFA-P-0001,LBoq1,-17.16242,-71.848465,-4.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Tía María
+OEFA-P-0002,LICen1,-17.143186,-71.868835,-5.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Tía María
+OEFA-P-0003,LMej1,-17.133298,-71.87779,-7.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Tía María
+OEFA-P-0004,nan,,,,,,
+OEFA-P-0005,DMCA-1,-15.679733,-72.244769,1684.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto central hidroeléctrica Laguna Azul
+OEFA-P-0006,MANA-33,-6.983884,-78.338979,3917.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0007,QOyoo-01,-16.170705,-70.581532,4183.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0008,MANA-25,-6.979967,-78.296847,3691.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0009,MANA-15,-6.967529,-78.307115,3792.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0010,AFCoch1,-7.037183,-78.301444,3793.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0011,AFBaNg3,-7.02769,-78.298986,3859.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0012,MANA-75,-6.983612,-78.330681,3805.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0013,AFLmin1,-7.05159,-78.292681,3700.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0014,AFAurel2,-7.058807,-78.301491,3519.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0015,RChal2,-7.052741,-78.335622,3304.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0016,HAgan-03,-16.215067,-70.590272,4619.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0017,AFVuelt,-7.033109,-78.2907,3847.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0018,AFMaMaq,-7.044481,-78.300815,3732.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0019,AFCoch2*,-7.038304,-78.299901,3784.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0020,AFHatun2,-7.052154,-78.299522,3581.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0021,MPuqui4,-7.045065,-78.315946,3589.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0022,MLCahu1,-7.031164,-78.332834,3560.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0023,AFFroilan1,-7.053567,-78.300111,3569.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0024,AFQuinB1,-7.035454,-78.289936,3839.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0025,FMana1,-7.040817,-78.279896,3811.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0026,AFLRSub1,-7.017905,-78.302351,3809.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0027,LAnga1,-14.427718,-72.281617,4453.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0028,ARI-03,-7.043262,-78.330929,3424.0,Agua residual,Agua residual industrial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0029,AFMichi2,-7.046423,-78.333786,3401.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0030,AFAurel3,-7.059406,-78.30033,3518.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0031,AFHatun3,-7.052334,-78.299313,3589.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0032,FMich-04,-7.042242,-78.32797,3450.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0033,RSanc1,-15.064072,-73.956712,2569.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0034,AFCocho1,-7.037183,-78.301444,3787.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0035,AFBaNg7,-7.026114,-78.29829,3804.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0036,AFBaNg6,-7.026027,-78.300505,3776.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0037,AFFroilan2,-7.05309,-78.300448,3556.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0038,AFCuschc2,-7.024281,-78.330043,3648.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0039,AFCocho2,-7.038304,-78.299901,3784.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0040,AFSAlt1,-7.042846,-78.359413,3582.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0041,MPuqui2,-7.047174,-78.316612,3507.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0042,AFBaNg4,-7.027062,-78.301403,3816.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0043,AFShita,-7.06098,-78.338414,3230.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0044,HBof-7,-7.017901,-78.309557,3885.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0045,AFQuinB2,-7.032614,-78.291101,3867.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0046,AFQuiMa,-7.026925,-78.338934,3540.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0047,QLAgu1,-7.040423,-78.302212,3757.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0048,FMich-05,-7.041712,-78.326951,3454.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0049,Q.Tr.LAgu1,-7.042309,-78.303386,3728.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0050,AFMichi1,-7.045512,-78.334009,3415.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0051,AFPaccha2,-7.042266,-78.296008,3744.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0052,AFCuschc1,-7.024232,-78.330993,3624.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0053,AFSAlt5,-7.04103,-78.359522,3565.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0054,AFPCum2,-7.039546,-78.286594,3772.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0055,QLuch,-7.004572,-78.295178,3661.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0056,AFHatun1,-7.049243,-78.297731,3652.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0057,LPist1,-14.428925,-72.306515,4435.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0058,HBof-9,-7.013389,-78.312096,3924.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0059,HBof-8,-7.013079,-78.313147,3909.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0060,MCort2,-7.032953,-78.336006,3536.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0061,QPerl1,-7.028188,-78.322788,3718.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0062,AFMichi3,-7.047737,-78.331265,3360.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0063,AFSAlt2,-7.045239,-78.355927,3585.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0064,AFJavier,-7.055965,-78.302177,3508.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0065,MCort1,-7.030408,-78.331663,3594.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0066,QCoch1,-7.038562,-78.300713,3782.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0067,FMich-03,-7.041063,-78.331864,3440.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0068,QLAgu2,-7.042066,-78.30364,3727.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0069,LCoch1,-7.036442,-78.299867,3791.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0070,LBrav4,-7.034333,-78.303992,3861.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0071,QQuish2,-7.027547,-78.325947,3658.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0072,FJatu-02,-16.176062,-70.563477,4184.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0073,Bofe1,-14.424029,-72.310456,4431.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0074,AFMichi7,-7.053788,-78.335381,3281.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0075,AFMilag,-7.061889,-78.345715,3329.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0076,QAgan-01A,-16.230123,-70.585493,4755.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0077,AFLRSub3,-7.023153,-78.297177,3768.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0078,AFCocho3,-7.013182,-78.31235,3921.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0079,RSeco2,-7.019924,-78.325096,3733.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0080,RMich1,-7.023955,-78.300011,3743.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0081,MLLif2,-7.056839,-78.286231,3633.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0082,Q.Tr.LAgu2,-7.043016,-78.303752,3708.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0083,AFSAlt3,-7.04858,-78.354009,3588.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0084,QYana3,-7.003037,-78.33021,3624.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0085,HAgan-01,-16.221447,-70.587939,4676.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0086,LBoy1,-7.012408,-78.290883,3734.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0087,LLipi1,-7.003546,-78.313301,3871.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0088,AFBaNg5,-7.025833,-78.302911,3750.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0089,AFPBla,-7.061278,-78.33834,3232.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0090,ARI-01,-7.042811,-78.331086,3432.0,Agua residual,Agua residual industrial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0091,AFFray,-7.061651,-78.343627,3313.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0092,AFMichi5,-7.053846,-78.336077,3277.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0093,RSeco1,-7.018134,-78.323307,3781.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0094,QSnom1,-7.01886,-78.273732,3696.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0095,LHuac1,-7.015164,-78.314328,3892.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0096,QQuish1,-7.024675,-78.319879,3782.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0097,RMich3,-7.032326,-78.31319,3705.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0098,Mana14,-15.043523,-73.910208,3514.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0099,QMisk1,-15.070859,-73.935002,2883.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0100,Mana12,-15.034083,-73.930712,3770.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0101,Mana3,-15.062185,-73.885024,3206.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0102,QLlau-01,-16.1629,-70.571309,3927.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0103,QdaD-2,-15.031526,-73.906299,3664.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0104,RMich4,-7.034934,-78.323626,3555.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0105,AFQuinB4,-7.036509,-78.292697,3819.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0106,LSCoch2,-7.023419,-78.31834,3788.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0107,AFMaqM,-7.012804,-78.315752,3886.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0108,HBof-2,-7.017698,-78.288339,3830.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0109,HBof-4,-7.025971,-78.290841,3755.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0110,ARI-05,-7.042879,-78.33029,3413.0,Agua residual,Agua residual industrial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0111,AFCoch2,-7.038304,-78.299901,3784.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0112,RMich2,-7.026666,-78.306324,3711.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0113,PZ-01,-7.041775,-78.33158,3448.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0114,AFMagM,-7.012804,-78.315752,3886.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0115,LBrav2,-7.033915,-78.303552,3871.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0116,QVigo,-7.028319,-78.281099,3658.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0117,AFPeñm,-7.022254,-78.315372,3847.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0118,LCoch2,-7.036587,-78.299857,3791.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0119,QCoto,-7.018863,-78.268036,3471.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0120,LSCoch1,-7.02292,-78.317954,3788.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0121,AFBaNg1,-7.025509,-78.295319,3806.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0122,HBof-1,-7.01852,-78.286789,3821.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0123,HBof-5,-7.014772,-78.304286,3868.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0124,Q.Tr.QQuin2,-7.06135,-78.291196,3559.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0125,FMich-02,-7.027253,-78.325162,3667.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0126,QQuish3,-7.031408,-78.332724,3554.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0127,MGW-CO-03,-14.074535,-70.711734,5099.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0128,LCaba2,-7.018304,-78.316814,3862.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0129,Mana1,-15.076409,-73.893385,2872.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0130,FMich-01,-7.037823,-78.313664,3757.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0131,LBoy2,-7.011557,-78.290527,3715.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0132,QOxas1,-7.015652,-78.320654,3807.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0133,QJamo2-01B,-16.195313,-70.574258,4742.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0134,QdaD-1,-15.026764,-73.908499,3770.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0135,LCaba1,-7.017625,-78.316448,3862.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0136,HPacha-03,-16.217465,-70.585065,4664.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0137,LBrav3,-7.03388,-78.303778,3861.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0138,AFLRSub2,-7.020891,-78.299902,3765.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0139,HBof-3,-7.023351,-78.295539,3776.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0140,QLapa1,-15.040522,-73.902748,3490.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0141,AFPamPm,-7.037106,-78.30366,3845.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0142,LPucc1,-14.438233,-72.27783,4365.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0143,QRmar1,-17.011399,-71.796399,749.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Tía María
+OEFA-P-0144,LBoy4,-7.006775,-78.290274,3663.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0145,QLara1,-15.040522,-73.902748,3488.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0146,AFHatun4,-7.051217,-78.296806,3674.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0147,PZ-1,-7.605154,-78.219868,3002.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0148,RSeco4,-7.029695,-78.34144,3496.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0149,LTaru4,-7.019446,-78.28587,3815.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0150,QLBoy,-7.00468,-78.290494,3634.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0151,PZ-7,-7.625263,-78.195514,2604.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0152,LTaru5,-7.019316,-78.285274,3815.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0153,PZ-04,-16.201585,-70.594941,4512.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0154,AFPCum1,-7.03843,-78.284286,3799.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0155,RSeco3,-7.02463,-78.335782,3581.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0156,QQuin1,-7.036427,-78.338211,3473.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0157,QApac-01A,-16.215132,-70.557146,4757.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0158,RQuin7,-7.052315,-78.33066,3314.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0159,RQuin6,-7.052882,-78.314545,3420.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0160,FPach-01,-16.21497,-70.580295,4732.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0161,QSN-16,-15.031526,-73.906299,3666.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0162,LTaru2,-7.018971,-78.285095,3815.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0163,QQuin4,-7.061589,-78.298184,3534.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0164,LTaru3,-7.019294,-78.284678,3815.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0165,MANA-10,-6.964213,-78.307197,3878.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0166,RChim1,-13.863022,-70.696838,4268.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0167,LBoy3,-7.00755,-78.289854,3663.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0168,AFMMuerte1,-7.059615,-78.338358,3457.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0169,EF-Alg1,-7.609268,-78.257263,2684.0,Agua residual,Agua residual industrial,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0170,HBof-6,-7.016279,-78.310244,3910.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0171,PZ-07,-16.202323,-70.573482,4782.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0172,RQuin8,-7.053519,-78.334107,3296.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0173,M.Surimana,-14.403936,-72.276292,4445.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0174,QAnsa-01,-16.149212,-70.62629,3692.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0175,FNatu6,-6.980042,-78.300426,3692.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0176,LCarb2,-6.993707,-78.310347,3749.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0177,QNell2,-7.050832,-78.313155,3460.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0178,PZ-02,-7.042502,-78.330653,3434.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0179,PPerf1,-6.376062,-79.13881,2284.0,Agua natural superficial,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0180,FMill-01A,-16.211912,-70.547565,4718.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0181,QYana1,-15.078169,-73.896399,3333.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0182,MPuqui3,-7.04596,-78.315986,3553.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0183,QYahu3-AB,-14.442411,-72.272813,4283.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0184,QKatr-02,-16.208153,-70.556184,4688.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0185,MUsnio1,-7.069103,-78.319298,3429.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0186,MPuqui1,-7.048881,-78.318022,3460.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0187,MGW-CO-11,-14.02052,-70.700423,5012.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0188,QJatun3,-7.055902,-78.302249,3524.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0189,QJamo2-01A,-16.195238,-70.5735,4743.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0190,MANA-19,-6.973784,-78.304268,3737.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0191,QSN-1,-15.041323,-73.905729,3490.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0192,QCarb1,-7.001268,-78.297321,3648.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0193,QKatr-03,-16.209157,-70.55853,4707.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0194,RLEnc,-7.054073,-78.33631,3292.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0195,LCarb1,-6.993915,-78.310445,3747.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0196,QQuin5,-7.059065,-78.302421,3516.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0197,Mana9,-15.058636,-73.940502,3130.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0198,QChan,-6.999519,-78.288544,3495.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0199,FNat7,-6.970378,-78.309133,3818.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0200,QYana2,-7.016735,-78.344226,3386.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0201,LLAren1,-7.019989,-78.314309,3873.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0202,CAPGra,-16.722411,-70.229697,4532.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
+OEFA-P-0203,FNat20,-7.568028,-78.2256,2962.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0204,MQ-23,-17.101639,-70.620443,3524.0,Agua natural subterránea,Agua subterránea de piezómetro,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
+OEFA-P-0205,QQello1,-14.424774,-72.300571,4534.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0206,QPiru1,-14.040082,-70.697384,4839.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0207,QQPam-01,-14.152575,-73.120771,3622.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0208,Mana2,-15.078169,-73.896399,2868.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Sancos
+OEFA-P-0209,RChal1,-7.0396,-78.339937,3418.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0210,FNatu4,-6.983355,-78.298391,3657.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0211,MANA-13,-6.966784,-78.311205,3892.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0212,RMich6,-7.049778,-78.331073,3340.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0213,AFCoch1*,-7.037183,-78.301444,3793.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0214,BNegr1,-14.019998,-70.692267,5056.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0215,ARI-04,-7.040121,-78.325188,3515.0,Agua residual,Agua residual industrial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0216,QCarb2,-7.002656,-78.291988,3592.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0217,QNPuq-01,-14.16821,-73.128911,3232.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0218,MANA-61,-6.992352,-78.332594,3854.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0219,AFMMuerte2,-7.060194,-78.338482,3245.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0220,RMich5,-7.045667,-78.329614,3389.0,Agua natural superficial,Agua superficial de río,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0221,AFJusti1,-7.054121,-78.300605,3540.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0222,FNat3,-6.966921,-78.300312,3771.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0223,QELag,-7.002434,-78.297378,3654.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0224,MLLif1,-7.055338,-78.284577,3668.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0225,QYahu1-AB,-14.439512,-72.287681,4299.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0226,AFPaccha1,-7.041885,-78.295685,3750.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0227,MANA-63,-6.992192,-78.331591,3878.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0228,LTaru1,-7.018985,-78.285927,3819.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0229,AFChug1,-7.046535,-78.290405,3732.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0230,AFCoch3,-7.038804,-78.302023,3771.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0231,Q.Tr.QQuin1,-7.058817,-78.287667,3596.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0232,AFLag,-7.032445,-78.318162,3587.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0233,Manan1,-14.401403,-72.285364,4422.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0234,FNat21a,-7.586142,-78.212577,2707.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0235,FNat24,-7.56985,-78.213804,2836.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0236,BSorn1,-14.020026,-70.692202,5053.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0237,FNat8,-6.968797,-78.309205,3815.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0238,AFMichi4,-7.053937,-78.336158,3271.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0239,FNatu5,-6.977872,-78.300258,3699.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0240,AFHatun5,-7.055074,-78.299668,3591.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0241,AFPAzu,-7.044758,-78.289439,3737.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0242,MANA-11,-6.966008,-78.311427,3898.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0243,MANA-73,-6.993326,-78.338654,3707.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0244,QSNHuay1A,-14.400755,-72.298942,4448.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero Utunsa
+OEFA-P-0245,LChul1,-13.96371,-70.656404,4401.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0246,QSnbr2,-6.355687,-79.13752,2169.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0247,FNat1,-7.600785,-78.213505,2829.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0248,QInti1,-14.032611,-70.691721,4834.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Corani de Bear Mining S.A.C.
+OEFA-P-0249,QJamo2-01C,-16.195093,-70.57478,4730.0,Agua natural superficial,Agua superficial de quebrada,Evaluación ambiental en el área de influencia del proyecto minero San Gabriel
+OEFA-P-0250,FLPam1,-6.371446,-79.13487,2204.0,Agua natural superficial,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0251,MANA-67,-6.991774,-78.331096,3893.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0252,FPara1,-6.350899,-79.113833,1956.0,Agua natural superficial,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0253,FNatu10,-6.956182,-78.321996,3780.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0254,LBrav1,-7.033814,-78.303164,3871.0,Agua natural superficial,Agua superficial de lago o laguna,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0255,LISur2,-17.15175,-71.859672,-3.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Tía María
+OEFA-P-0256,MANA-17,-6.968902,-78.307125,3779.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0257,QLuyc-02,-14.155212,-73.112482,3889.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0258,Filtración1,-7.600776,-78.213478,2829.0,Agua natural superficial,Agua superficial de manantial,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0259,FLPal1,-6.350899,-79.113833,1956.0,Agua natural superficial,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0260,LTam-01,-14.151372,-73.079472,4416.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0261,FSIsa1,-6.361698,-79.082835,2289.0,Agua natural superficial,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0262,QLahu-1,-14.193883,-72.362896,4045.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto de exploración Haquira
+OEFA-P-0263,ARI-02,-7.043064,-78.330994,3428.0,Agua residual,Agua residual industrial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0264,QPSol1,-6.317744,-79.084064,1584.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0265,QQOWa-03,-14.15497,-73.129954,3443.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0266,AFSugChi,-7.053303,-78.321758,3442.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0267,MLPeñ-01,-6.997206,-78.336182,3808.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0268,QLamb-01,-14.153587,-73.123031,3568.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0269,FNatu11,-6.95707,-78.322334,3909.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0270,QSnbr1,-6.36863,-79.138756,2211.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0271,MShil-01,-6.993832,-78.333905,3834.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0272,FEVer1,-6.333101,-79.053593,2294.0,Agua natural superficial,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0273,RLIra3,-6.357368,-79.149944,2606.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0274,QChu1b,-7.593329,-78.207534,2575.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0275,LTira-01,-14.152754,-73.08171,4271.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0276,QLLaj1,-6.364283,-79.131824,2101.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0277,AFOxas,-7.01482,-78.318977,3829.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0278,FNaman1,-6.361698,-79.082835,2289.0,Agua natural superficial,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0279,QShi1a,-7.601944,-78.229384,3053.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia de la Unidad Minera Shahuindo
+OEFA-P-0280,MProp1,-6.968063,-78.304174,3784.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0281,QMama-01,-14.186946,-73.095766,3122.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0282,QQair-01,-14.154275,-73.11736,3648.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0283,QUChu-01,-14.141422,-73.118363,3293.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0284,MChau1,-7.052664,-78.284574,3709.0,Agua natural subterránea,Agua subterránea de manantial,Evaluación ambiental en el área de influencia del proyecto minero Michiquillay
+OEFA-P-0285,QHuan-2,-14.15953,-72.343341,4000.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto de exploración Haquira
+OEFA-P-0286,MLGala1,-6.946734,-78.314691,3761.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0287,RLIra1,-6.367782,-79.159573,2909.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero La Granja
+OEFA-P-0288,QChuq-01,-14.143001,-73.122674,3246.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0289,LINor2,-17.135719,-71.874504,0.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Tía María
+OEFA-P-0290,QChuq-02,-14.14211,-73.118571,3267.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0291,FNat2,-6.966976,-78.305274,3820.0,Agua natural subterránea,Agua subterránea de afloramiento,Evaluación ambiental en el área de influencia del proyecto El Galeno
+OEFA-P-0292,QChac-01,-14.163791,-73.091006,3663.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el ámbito del proyecto de exploración minera Los Chancas
+OEFA-P-0293,LISur1,-17.147895,-71.864101,4.0,Agua natural superficial,Agua superficial de ríos y quebradas,Evaluación ambiental en el área de influencia del proyecto minero Tía María
+OEFA-P-0294,Bof-15,-17.083824,-70.601693,4007.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
+OEFA-P-0295,Bof-16,-16.649764,-70.412504,4302.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
+OEFA-P-0296,Bof-17,-16.70128,-70.348549,4407.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
+OEFA-P-0297,Bof-12,-16.744341,-70.41004,4402.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
+OEFA-P-0298,Bof-13,-17.097029,-70.613791,3684.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
+OEFA-P-0299,Bof-14,-17.09623,-70.672262,3310.0,Agua natural superficial,Agua superficial de bofedal,Evaluación ambiental en el área de influencia del proyecto minero Quellaveco
