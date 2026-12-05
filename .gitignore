@@ -23,4 +23,8 @@ _extras/
 
 # Configuración local
 config/sources.local.yaml
+
+# Datos crudos (no versionar; se descargan de fuentes públicas)
+datasets/GFQA_v3/
+datasets/*.csv
 docs/
