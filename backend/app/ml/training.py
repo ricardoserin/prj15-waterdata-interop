@@ -18,7 +18,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import average_precision_score, brier_score_loss, confusion_matrix, log_loss, precision_recall_curve, roc_auc_score, roc_curve
 from sklearn.inspection import partial_dependence, permutation_importance
-from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold, TimeSeriesSplit
+from sklearn.model_selection import StratifiedKFold, TimeSeriesSplit
 from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
@@ -329,35 +329,31 @@ def _cv_scores(model, X: pd.DataFrame, y: pd.Series, dates: pd.Series, progress_
 
 
 def _nested_optuna_xgb(
-    X: pd.DataFrame, y: pd.Series, groups, ratio: float, seed: int, n_trials: int = 8
+    X: pd.DataFrame, y: pd.Series, groups, ratio: float, seed: int, n_trials: int = 8, dates: pd.Series | None = None
 ) -> dict:
-    """CV anidada 5×3 para XGBoost con agrupación por estación.
+    """CV anidada 5×3 para XGBoost con pliegues TEMPORALES (corrección FON-03).
 
-    Los folds externos e internos usan StratifiedGroupKFold con la estación como grupo para que
-    ninguna estación aparezca a la vez en entrenamiento y validación; si la estratificación por
-    grupo no es viable (algún grupo con una sola clase) se degrada a StratifiedKFold y se anota.
+    Los pliegues externos e internos usan TimeSeriesSplit sobre la serie ordenada
+    cronológicamente, de modo que la validación siempre queda después del entrenamiento
+    en el tiempo y se evita la fuga por autocorrelación que introducían los pliegues
+    aleatorios estratificados.
     """
-    g_arr = groups.to_numpy() if hasattr(groups, "to_numpy") else np.asarray(groups)
     trials: list[dict] = []
     outer_metrics: list[dict] = []
 
-    def _splits(X_, y_, g_, n_splits):
-        try:
-            return (
-                list(StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=seed).split(X_, y_, groups=g_)),
-                "StratifiedGroupKFold",
-            )
-        except ValueError:
-            return (
-                list(StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=seed).split(X_, y_)),
-                "StratifiedKFold",
-            )
+    if dates is not None:
+        order = dates.argsort().to_numpy()
+        X = X.iloc[order]
+        y = y.iloc[order]
 
-    outer_splits, outer_cv = _splits(X, y, g_arr, 5)
+    def _splits(X_, n_splits):
+        return list(TimeSeriesSplit(n_splits=n_splits).split(X_)), "TimeSeriesSplit"
+
+    outer_splits, outer_cv = _splits(X, 5)
     if not outer_splits:
         return {"best_params": dict(XGB_GRID[0]), "trials": [], "outer_metrics": [], "cv": "none"}
 
-    def objective(trial, Xt: pd.DataFrame, yt: pd.Series, gt) -> float:
+    def objective(trial, Xt: pd.DataFrame, yt: pd.Series) -> float:
         params = {
             "n_estimators": trial.suggest_int("n_estimators", 100, 400),
             "max_depth": trial.suggest_int("max_depth", 3, 8),
@@ -366,7 +362,7 @@ def _nested_optuna_xgb(
             "colsample_bytree": trial.suggest_float("colsample_bytree", 0.6, 1.0),
             "min_child_weight": trial.suggest_int("min_child_weight", 1, 10),
         }
-        inner_splits, _ = _splits(Xt, yt, gt, 3)
+        inner_splits, _ = _splits(Xt, 3)
         scores = []
         for tr_idx, va_idx in inner_splits:
             if yt.iloc[va_idx].nunique() < 2:
@@ -377,9 +373,8 @@ def _nested_optuna_xgb(
 
     for fold, (tr_idx, va_idx) in enumerate(outer_splits, start=1):
         Xt, yt = X.iloc[tr_idx], y.iloc[tr_idx]
-        gt = g_arr[tr_idx]
         study = optuna.create_study(direction="maximize", sampler=optuna.samplers.TPESampler(seed=seed + fold))
-        study.optimize(lambda t: objective(t, Xt, yt, gt), n_trials=n_trials, show_progress_bar=False)
+        study.optimize(lambda t: objective(t, Xt, yt), n_trials=n_trials, show_progress_bar=False)
         for t in study.trials:
             if t.state != optuna.trial.TrialState.COMPLETE:
                 continue
@@ -399,7 +394,7 @@ def _nested_optuna_xgb(
         )
 
     final = optuna.create_study(direction="maximize", sampler=optuna.samplers.TPESampler(seed=seed))
-    final.optimize(lambda t: objective(t, X, y, g_arr), n_trials=n_trials, show_progress_bar=False)
+    final.optimize(lambda t: objective(t, X, y), n_trials=n_trials, show_progress_bar=False)
     return {"best_params": dict(final.best_params), "trials": trials, "outer_metrics": outer_metrics, "cv": outer_cv}
 
 
@@ -567,7 +562,7 @@ def run(dataset: Dataset, seed: int = RANDOM_STATE, artifact_dir: str | None = N
             raise ValueError(f"El conjunto de {part_name} no contiene ambas clases.")
 
     ratio = float((train.y == 0).sum() / max((train.y == 1).sum(), 1))
-    optuna_result = _nested_optuna_xgb(train.X, train.y, train.groups, ratio, seed, n_trials=8)
+    optuna_result = _nested_optuna_xgb(train.X, train.y, train.groups, ratio, seed, n_trials=8, dates=train.dates)
     best_params = optuna_result["best_params"]
     trials = optuna_result["trials"]
 
@@ -608,7 +603,7 @@ def run(dataset: Dataset, seed: int = RANDOM_STATE, artifact_dir: str | None = N
     if outer:
         frame_outer = pd.DataFrame(outer)
         results["XGBoost"]["cv_nested"] = {
-            "method": "Optuna · 5 folds externos estratificados × 3 inner folds",
+            "method": "Optuna · 5 folds externos temporales × 3 inner folds",
             "folds": outer,
             "mean": {k: round(float(frame_outer[k].mean()), 4) for k in ("average_precision", "roc_auc", "balanced_accuracy")},
             "std": {k: round(float(frame_outer[k].std(ddof=1)), 4) for k in ("average_precision", "roc_auc", "balanced_accuracy")},
@@ -763,7 +758,7 @@ def run(dataset: Dataset, seed: int = RANDOM_STATE, artifact_dir: str | None = N
         "best_metrics": best["metrics"],
         "comparison": {"name": compare_name, "vs": "Regresión logística"},
         "tuning": {
-            "method": "Optuna · CV anidada 5×3 (XGBoost)",
+            "method": "Optuna · CV anidada 5×3 temporal (XGBoost)",
             "cv": optuna_result.get("cv"),
             "trials": trials,
             "best": best_params,

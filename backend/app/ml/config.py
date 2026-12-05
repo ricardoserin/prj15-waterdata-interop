@@ -19,7 +19,7 @@ def default_protocol_config() -> dict:
         "split": {"train": 0.70, "val": 0.15, "test": 0.15},
         "cv": {
             "primary": "TimeSeriesSplit(n_splits=5)",
-            "nested": "StratifiedGroupKFold(5 x 3, grupos=estación)",
+            "nested": "TimeSeriesSplit(5 x 3, temporal)",
         },
         "optuna": {
             "sampler": "TPE",
