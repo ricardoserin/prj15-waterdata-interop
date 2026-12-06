@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import pandas as pd
-from sqlalchemy import select
+from sqlalchemy import delete, func, select
 
 from app.db.session import SessionLocal
 from app.models import Dataset, DatasetVersion, Observation, Source, Station, Variable
@@ -84,9 +84,16 @@ def main() -> None:
         version = db.execute(
             select(DatasetVersion).where(DatasetVersion.dataset_id == dataset.id, DatasetVersion.version == 1)
         ).scalar_one_or_none()
-        if version is not None and version.record_count > 0:
-            print(f"Ya existe {DATASET_CODE} v1; no se recarga.")
-            return
+        if version is not None:
+            n = db.execute(
+                select(func.count()).select_from(Observation).where(Observation.dataset_version_id == version.id)
+            ).scalar()
+            if n and n > 0:
+                print(f"Ya existe {DATASET_CODE} v1 con {n} observaciones; no se recarga.")
+                return
+            # Versión previa sin observaciones (carga interrumpida): eliminarla y reintentar.
+            db.execute(delete(DatasetVersion).where(DatasetVersion.id == version.id))
+            db.commit()
 
         version = DatasetVersion(
             dataset_id=dataset.id,
