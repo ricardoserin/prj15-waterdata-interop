@@ -1,100 +1,125 @@
 """Prepara el dataset de Arequipa (HydroShare, Data in Brief 2024) como datos REALES de Perú.
 
-Fuente: Rymes et al. (2024) "Surface water quality database for five watersheds in the
-Arequipa region of Southern Peru". Data in Brief 56: 110770.
-Dataset: https://doi.org/10.4211/hs.a3bf484a94f04d5caa5f5a4fc5225e9f
-
-TEMPLATE — ajusta SRC y los nombres de columna (COL_*) según el libro de Excel que
-descargues de HydroShare. El dataset ya incluye el valor estandarizado (mg/L).
+Fuente: Rymes et al. (2024) Data in Brief 56: 110770 · DOI 10.4211/hs.a3bf484a94f04d5caa5f5a4fc5225e9f
 """
+import glob
 import unicodedata
 from pathlib import Path
 
 import pandas as pd
 
-# TODO: ruta del Excel descargado de HydroShare.
-SRC = Path(r"D:\Dev\prj15-interop-ambiental\datasets\Arequipa_water_quality.xlsx")
+FOLDER = Path(r"D:\Dev\prj15-interop-ambiental\_extras\adb9d544-70cd-4cfc-9086-efc07181351e")
 OUT = Path(r"D:\Dev\prj15-interop-ambiental\backend\scripts\data")
 OUT.mkdir(parents=True, exist_ok=True)
 
-# TODO: nombres de columna reales (pestaña "Water Quality Aqueous").
-SHEET_AQ = "Water Quality Aqueous"
-COL_STATION = "Station"        # código o descripción de la estación
-COL_DATE = "Date"              # fecha de muestreo
-COL_PARAM = "Analyte"          # nombre del analito
-COL_VALUE = "Standard Value"   # valor estandarizado (mg/L); usa "Value" si no existe
-COL_UNIT = "Unit"              # unidad reportada
-
-# TODO: nombres de columna reales (pestaña "Stations").
-SHEET_STN = "Stations"
-COL_STN_CODE = "Station ID"
-COL_STN_NAME = "Station Name"
-COL_LAT = "Latitude"
-COL_LON = "Longitude"
-COL_ALT = "Altitude"
-COL_BASIN = "Watershed"
-
-# Mapeo analito (nombre normalizado, inglés/español) → variable canónica.
-PARAM_MAP = [
-    ("arsenic", "AS"), ("arsenico", "AS"),
-    ("cadmium", "CD"), ("cadmio", "CD"),
-    ("lead", "PB"), ("plomo", "PB"),
-    ("biochemical oxygen demand", "DBO5"), ("bod", "DBO5"), ("demanda bioquimica", "DBO5"),
-    ("dissolved oxygen", "OD"), ("oxigeno disuelto", "OD"),
-    ("potencial de hidrogeno", "PH"), (" ph", "PH"),
-    ("conduct", "CE"), ("conductividad", "CE"),
-    ("temperature", "TEMP_AGUA"), ("temperatura", "TEMP_AGUA"),
-    ("coliform", "CTT"), ("coliformes", "CTT"),
-    ("turbidity", "TURB"), ("turbidez", "TURB"), ("turbiedad", "TURB"),
+# (variable canónica, patrón sobre el nombre normalizado). "=..." exige coincidencia exacta.
+COLUMN_MAP = [
+    ("TEMP_AGUA", "water temp"),
+    ("PH", "=ph"),
+    ("CE", "electrical conductivity"),
+    ("OD", "do (mg/l)"),
+    ("DBO5", "biochemical oxygen demand (mg/l)"),
+    ("AS", "arsenic (mg/l)"),
+    ("CD", "cadmium (mg/l)"),
+    ("PB", "lead (mg/l)"),
+    ("CTT", "thermotolerant coliform"),
 ]
 
 
 def norm(s: str) -> str:
-    s = str(s)
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
-    return " " + s.lower().strip()
+    s = " ".join(str(s).replace("\n", " ").split()).lower()
+    s = s.replace("µ", "u").replace("μ", "u")
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
 
 
-def map_param(name: str) -> str | None:
-    n = norm(name)
-    for key, var in PARAM_MAP:
-        if key in n:
-            return var
+def find_col(cols, patterns):
+    """Devuelve la primera columna cuyo nombre normalizado contiene cualquiera de los patrones."""
+    norm_cols = [norm(c) for c in cols]
+    for pat in patterns:
+        for c, nc in zip(cols, norm_cols):
+            if pat in nc:
+                return c
     return None
 
 
+def to_num(x):
+    s = str(x).strip().replace("<", "").replace(">", "").replace(",", ".").replace(" ", "")
+    return pd.to_numeric(s, errors="coerce")
+
+
 def main() -> None:
-    df = pd.read_excel(SRC, sheet_name=SHEET_AQ)
-    stations_df = pd.read_excel(SRC, sheet_name=SHEET_STN)
+    files = sorted(glob.glob(str(FOLDER / "*.xlsx")))
+    obs_rows: list[tuple] = []
+    station_rows: list[dict] = []
 
-    df[COL_DATE] = pd.to_datetime(df[COL_DATE], errors="coerce")
-    # El dataset usa coma decimal originalmente; por si acaso, normalizamos a punto.
-    df["_value"] = pd.to_numeric(df[COL_VALUE].astype(str).str.replace(",", "."), errors="coerce")
+    for f in files:
+        xl = pd.ExcelFile(f)
+        aq_sheet = next(s for s in xl.sheet_names if s.endswith("WQ Aqueous"))
+        st_sheet = next(s for s in xl.sheet_names if s.endswith("Stations"))
+        aq = pd.read_excel(f, sheet_name=aq_sheet)
+        st = pd.read_excel(f, sheet_name=st_sheet)
 
-    rows = []
-    for _, r in df.iterrows():
-        var = map_param(r[COL_PARAM])
-        if var is None or pd.isna(r["_value"]):
-            continue
-        rows.append((str(r[COL_STATION]).strip(), r[COL_DATE], var, float(r["_value"]), str(r[COL_UNIT])))
-    obs = pd.DataFrame(rows, columns=["estacion", "fecha", "variable", "valor", "unidad_origen"])
-    obs = obs.groupby(["estacion", "fecha", "variable"], as_index=False).agg(
-        valor=("valor", "mean"), unidad_origen=("unidad_origen", "first")
-    )
+        col_date = find_col(aq.columns, ["date sample collected"])
+        col_station = find_col(aq.columns, ["station id code"])
+        col_watershed = find_col(aq.columns, ["watershed"])
+        col_body = find_col(st.columns, ["body of water"])
+        col_lat = find_col(st.columns, ["latitude"])
+        col_lon = find_col(st.columns, ["longitude"])
+        col_stn_code = find_col(st.columns, ["station id code"])
 
-    stn = stations_df[[COL_STN_CODE, COL_STN_NAME, COL_LAT, COL_LON, COL_ALT, COL_BASIN]].rename(
-        columns={
-            COL_STN_CODE: "code", COL_STN_NAME: "name", COL_LAT: "lat", COL_LON: "lon",
-            COL_ALT: "altitude_m", COL_BASIN: "basin",
-        }
-    )
-    stn["code"] = stn["code"].astype(str).str.strip()
+        watershed = str(aq[col_watershed].dropna().iloc[0]) if col_watershed is not None else Path(f).stem.split("_")[0]
+
+        aq_cols_norm = [norm(c) for c in aq.columns]
+        col_to_var: dict[str, str] = {}
+        for var, pat in COLUMN_MAP:
+            if pat.startswith("="):
+                exact = pat[1:]
+                for c, nc in zip(aq.columns, aq_cols_norm):
+                    if nc == exact:
+                        col_to_var[c] = var
+                        break
+            else:
+                for c, nc in zip(aq.columns, aq_cols_norm):
+                    if pat in nc:
+                        col_to_var[c] = var
+                        break
+
+        aq[col_date] = pd.to_datetime(aq[col_date], errors="coerce")
+        for c in col_to_var:
+            aq[c] = aq[c].map(to_num)
+
+        for _, r in aq.iterrows():
+            code = str(r[col_station]).strip()
+            if not code or pd.isna(r[col_date]):
+                continue
+            for c, var in col_to_var.items():
+                v = r[c]
+                if pd.notna(v):
+                    obs_rows.append((code, r[col_date], var, float(v)))
+
+        for _, r in st.iterrows():
+            station_rows.append({
+                "code": str(r[col_stn_code]).strip(),
+                "name": str(r[col_body])[:200] if col_body is not None else "",
+                "lat": r[col_lat],
+                "lon": r[col_lon],
+                "basin": watershed,
+                "region": "Arequipa",
+            })
+
+    obs = pd.DataFrame(obs_rows, columns=["estacion", "fecha", "variable", "valor"])
+    obs = obs.groupby(["estacion", "fecha", "variable"], as_index=False).agg(valor=("valor", "mean"))
+
+    stn = pd.DataFrame(station_rows).drop_duplicates("code")
+    stn = stn.groupby("code", as_index=False).first()
 
     stn.to_csv(OUT / "arequipa_agua_stations.csv", index=False)
     obs.to_csv(OUT / "arequipa_agua_obs.csv", index=False)
 
-    print("estaciones:", len(stn), "con coordenadas:", int(stn["lat"].notna().sum()))
-    print("observaciones mapeadas:", len(obs))
+    print("libros:", len(files))
+    print("estaciones:", len(stn), "| con coordenadas:", int(stn["lat"].notna().sum()))
+    print("observaciones:", len(obs))
+    print("rango fechas:", obs["fecha"].min(), "a", obs["fecha"].max())
     print("por variable:", obs["variable"].value_counts().to_dict())
 
 
