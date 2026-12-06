@@ -1,19 +1,71 @@
 code,name,lat,lon,basin,region
-Alata,nan,,,Chili,Arequipa
-Apos1,nan,-16.5623866,-70.18686582,Tambo,Arequipa
-CAEMM-01,nan,-17.09834251,-71.8942753,Tambo,Arequipa
-CAEMM-02,nan,-17.06080755,-71.73397323,Tambo,Arequipa
-CAEMM-03,nan,-17.02661197,-72.002528,Tambo,Arequipa
-CAEMM-04,nan,-17.06662262,-71.76931355,Tambo,Arequipa
+RColc,"Río Colca, before entering the Condoroma Dam",-15.49618812,-71.20468429,Camaná,Arequipa
+RColc1,"Río Colca, at the outlet of the Condoroma Dam",-15.38228997,-71.28896755,Camaná,Arequipa
+RColc2,"Río Colca, before entering the Bocatoma de Tuti",-15.5343069,-71.53822914,Camaná,Arequipa
+RColc3,"Río Colca, From the Tapay Bridge",-15.59355051,-72.00052328,Camaná,Arequipa
+RColc4,"Río Colca,before the confluence with the Río Capiza",-15.84812217,-72.44318686,Camaná,Arequipa
+RMaje1,"Río Majes, from the Huancarqui Bridge",-16.07815917,-72.48199727980054,Camaná,Arequipa
+RMaje2,"Río Majes, from the Punta Colorada Bridge",-16.27542698,-72.45179533,Camaná,Arequipa
+RCama1,"Río Camaná, From the Bocatoma El Brazo",-16.54296748,-72.70105539,Camaná,Arequipa
+RCama2,"Río Camaná, Montes Nuevos sector before entering the sea",-16.62761504,-72.75981218543596,Camaná,Arequipa
+ROrco1,"Río Orcopampa, headwaters of the Río Orcopampa",-15.10478029,-72.19762068,Camaná,Arequipa
+ROrco2,"Río Orcopampa, from the Huilluco aerial canal",-15.30403245,-72.35203975,Camaná,Arequipa
+ROrco3,"Río Orcopampa, from the Huancarama Hydroelectric Intake",-15.1855274,-72.24989432,Camaná,Arequipa
+QElsa1,"Quebrada El Salto, downstream of Laguna Chumille - Arcata",-14.95197307,-72.32496097,Camaná,Arequipa
+QAroc1,"Quebrada Arocpampa, upstream of the Laguna Huisca Huisca",-14.99388759,-72.30072599,Camaná,Arequipa
+RArca1,"Río Arcata, at the exit from Laguna Arcata",-15.0586635,-72.28517832,Camaná,Arequipa
+RChil1,"Río Chilcaymarca, upstream of the Rampa Mario Bridge",-15.25959689,-72.3693364,Camaná,Arequipa
+RChil2," 51 / 5,000 Río Chilcaymarca, downstream of the Rampa Raúl sector",-15.27817962,-72.35191794,Camaná,Arequipa
+RAnda,"Río Andagua, from the Bocatoma Andagua",-15.4651372,-72.39005959,Camaná,Arequipa
+RAnda1,"Río Andagua, upstream from Laguna Chachas",-15.52331713,-72.27720108,Camaná,Arequipa
+RCond,"Río Condoroma, before entering the Condoroma Dam",-15.39542761,-71.23826364,Camaná,Arequipa
+RCond1,Río Condoroma,-15.26160712,-71.07328069,Camaná,Arequipa
+RChall1,Río Challahuire,-14.96610543,-72.32772172,Camaná,Arequipa
+ROrco4,Río Orcopampa,-15.21816421,-72.3129205,Camaná,Arequipa
+RUmac,Río Umachulco,-15.22804854,-72.385842,Camaná,Arequipa
+RAnda2,"Río Andagua, from the Bocatoma Andagua",-15.4651372,-72.39005959,Camaná,Arequipa
+RCaca1-A,Río Cacamayo,-15.35767149,-72.14958367,Camaná,Arequipa
+RCaca1-B,Río Cacamayo,-15.34369425,-72.1084522,Camaná,Arequipa
+RChal1-A,Río Challa,-15.46149741,-72.11771741,Camaná,Arequipa
+RChal1-B,Río Challa,-15.46244155,-72.12295622,Camaná,Arequipa
+RMama1,"Río Mamacocha, exit from Laguna Mamacocha",-15.67911281,-72.24431438,Camaná,Arequipa
+RTipa1,"Río Tipán, 20 meters before the Capiza bridge",-15.7632253,-72.46894364,Camaná,Arequipa
+RTapa1,"Río Taparza, 20 meters before the confluence with the Río Tipán",-15.76360781,-72.46843519,Camaná,Arequipa
+RCapi1,"Río Capiza, before the confluence with the Río Colca",-15.84936895,-72.44397367,Camaná,Arequipa
+RBlan1,"Río Blanco, downstream of the Chuquibamba hydroelectric plant",-15.78552998,-72.65603823,Camaná,Arequipa
+RGran1,"Río Grande, from the Huario Bridge",-15.91618665,-72.55084689,Camaná,Arequipa
+QLuli1,Quebrada Luli,-15.26160712,-71.07328069,Camaná,Arequipa
+QLuli2,Quebrada Luli,-15.25950258,-71.08585334,Camaná,Arequipa
+RColc5,Río Colca,-15.6299647,-71.79261504,Camaná,Arequipa
+QPuma1,Quebrada Pumayo,-15.02718405,-72.15800746,Camaná,Arequipa
+QPuma2,Quebrada Pumayo,-15.02322551,-72.13835947,Camaná,Arequipa
+RCaca1,"Río Cacamayo, upstream of the U.P. Shila Mining",-15.38438255,-72.16699047,Camaná,Arequipa
+RCaca2,"Río Cacamayo, downstream of Tailings Dam No. 4 of U.P. Shila Mining",-15.34026716,-72.09699685,Camaná,Arequipa
+QFull1,Quebrada Fullchunna,-15.45787768,-72.09641611,Camaná,Arequipa
+QFull2,Quebrada Fullchunna,-15.46055012,-72.08605234,Camaná,Arequipa
+RChal1,"Río Challa, upstream of the 4880 CEDIMIN mine entrance, Choco district",-15.44792929,-72.12161095,Camaná,Arequipa
+RChal2,"Río Challa, downstream of level 4880, Choco district",-15.46379081,-72.13158839,Camaná,Arequipa
+RChil,Río Chili,,,Chili,Arequipa
+RTinG1,Río Tingo Grande,-16.45993648,-71.57389118,Chili,Arequipa
+RCH-08,Río Chili,,,Chili,Arequipa
+QAñas1,Quebrada Añashuayco,-16.42553029,-71.67513424,Chili,Arequipa
+RSigu1,Río Siguas,-16.19238013,-72.04711116,Chili,Arequipa
+RQuil1,Río Quilca,-16.69072127,-72.40603831,Chili,Arequipa
+RChil4,Río Chili,-16.41784335,-71.55264513,Chili,Arequipa
+RChil6,Río Chili,,,Chili,Arequipa
+RChil7,Río Chili,-16.4526367,-71.57916743,Chili,Arequipa
+RChil8,Río Chili,-16.42662651,-71.67486851,Chili,Arequipa
+RSigu2,Río Siguas,-16.39811392,-72.16270602,Chili,Arequipa
+RVito2,Río Vítor,-16.59014027,-72.0092883,Chili,Arequipa
+QLucm,Quebrada Lucmani,,,Chili,Arequipa
+RLaMi1,Río La Mina,,,Chili,Arequipa
+RLihu2,Río Lihualla,-16.03901358,-71.87920078,Chili,Arequipa
+RLlut1,Río Huasamayo,,,Chili,Arequipa
 CAHuQu,Río Huasamayo,-15.9129437,-72.07769584,Chili,Arequipa
-CAPB-01,nan,-17.13816422,-71.77453287,Tambo,Arequipa
-CAT-01,nan,-17.07199506,-71.73678404,Tambo,Arequipa
-CPast,Pasto Grande Canal at the reservior exit,-16.7218595,-70.2308078,Tambo,Arequipa
-Canal Polvora-Chicas,nan,,,Chili,Arequipa
-Charcani,nan,,,Chili,Arequipa
-Charcani II Santuario (Rio),nan,,,Chili,Arequipa
-Cosio - Santa Rosa,nan,,,Chili,Arequipa
-EABla1F,Aguada Blanca Reservoir,,,Chili,Arequipa
+RSumb3,Río Sumbay,-15.86175849,-71.1572375,Chili,Arequipa
+RSumb4,Río Sumbay,-16.06383021,-71.36298345,Chili,Arequipa
+RVíto2,Río Vítor,-16.59014027,-72.0092883,Chili,Arequipa
+RYura3,Río Yura,,,Chili,Arequipa
 EABla1S,Aguada Blanca Reservoir,,,Chili,Arequipa
 EABla2F,Aguada Blanca Reservoir,,,Chili,Arequipa
 EABla2S,Aguada Blanca Reservoir,,,Chili,Arequipa
@@ -21,247 +73,198 @@ EChal2S,Chalhuanca/Capillune Reservoir,,,Chili,Arequipa
 EFray1S,El Frayle Reservoir,,,Chili,Arequipa
 EFray2S,El Frayle Reservoir,,,Chili,Arequipa
 EPill2S,Pillones Reservoir,,,Chili,Arequipa
+EUzun1S,San Jose de Uzuña/Yamaorco Reservoir,,,Chili,Arequipa
+EABla1F,Aguada Blanca Reservoir,,,Chili,Arequipa
+Qceme,Quebrada Cementerio,,,Chili,Arequipa
+RLami2,Río La Mina,,,Chili,Arequipa
+RToto,Río Totorani,,,Chili,Arequipa
+RChil9,Aguada Blanca Reservoir,,,Chili,Arequipa
 EUZun2S,San Jose de Uzuña/Yamaorco Reservoir,,,Chili,Arequipa
 EUZun3S,San Jose de Uzuña/Yamaorco Reservoir,,,Chili,Arequipa
-EUzun1S,San Jose de Uzuña/Yamaorco Reservoir,,,Chili,Arequipa
-Filtr.  Aguas Calientes,nan,,,Chili,Arequipa
-Filtr. Los Banos,nan,,,Chili,Arequipa
-Ingreso Represa Aguada Blanca,nan,,,Chili,Arequipa
-LBoq1,nan,-17.1624039,-71.84959891,Tambo,Arequipa
-LICen1,nan,-17.14317021,-71.86997727,Tambo,Arequipa
-LINor1,nan,-17.13529573,-71.87571664,Tambo,Arequipa
-LINor2,nan,-17.13570306,-71.87564778,Tambo,Arequipa
-LISur1,nan,-17.14787888,-71.8652408,Tambo,Arequipa
-LISur2,nan,-17.15173431,-71.86081036,Tambo,Arequipa
-LMej1,nan,-17.13328138,-71.87893509,Tambo,Arequipa
-LPall1,"At the Pallapalla lake outlet, headwaters of the Yauca",-14.73663887,-73.74971908,Yauca,Arequipa
-MSDom1,nan,-17.09924525,-71.76109995,Tambo,Arequipa
-Manantial Canuma,nan,,,Chili,Arequipa
-Manantial La Paccha,nan,,,Chili,Arequipa
-Manantial Orihuela,nan,,,Chili,Arequipa
-Manantial Totorani,nan,,,Chili,Arequipa
-Moroco,nan,,,Chili,Arequipa
-Ophellan,nan,,,Chili,Arequipa
-PHuma,Partidor Humalso ,-16.8410489,-70.5512232,Tambo,Arequipa
-Palca,nan,,,Chili,Arequipa
-Palca (Chili y Yura),nan,,,Chili,Arequipa
-Palca (Rio Vitor),nan,,,Chili,Arequipa
-Puente Bajo Grau (Rio),nan,,,Chili,Arequipa
-Puente Grau,nan,,,Chili,Arequipa
-Puente San Martin,nan,,,Chili,Arequipa
-Puente Sotillo,nan,,,Chili,Arequipa
-Puente Tiabaya (Rio),nan,,,Chili,Arequipa
-Puente Tingo,nan,,,Chili,Arequipa
-Puente Tingo (Rio),nan,,,Chili,Arequipa
-Puente Uchumayo (Rio),nan,,,Chili,Arequipa
-Puente Vallecito,nan,,,Chili,Arequipa
-Puento Huayco,nan,-16.43221767,-71.62767551,Chili,Arequipa
-Punto Arancota,nan,-16.44806776,-71.57538189,Chili,Arequipa
-Punto Puente Tiabaya,nan,-16.45539103,-71.59675379,Chili,Arequipa
-Punto Villa Hermosa,nan,-16.42754189,-71.56246752,Chili,Arequipa
-QAcos1,"Quebrada Acosiri, before passing the Aruntani SAC mine",-16.6510159,-70.0346611,Tambo,Arequipa
-QAcos2,"Quebrada Acosiri, after the mining operations",-16.6548163,-70.0553373,Tambo,Arequipa
-QAgan,"Quebrada Agani, upstream O.M San Gabriel",-16.2142904,-70.5908221,Tambo,Arequipa
-QAnsa,"Quebrada Ansamani, before the confluence with Río Ichuna",-16.1489845,-70.6271587,Tambo,Arequipa
-QApos1,"Quebrada Apostoloni, upstream of the mining operations",-16.5752946,-70.181756,Tambo,Arequipa
-QApos2,Ansamani Creek,-16.5751535,-70.2063661,Tambo,Arequipa
-QAroc1,"Quebrada Arocpampa, upstream of the Laguna Huisca Huisca",-14.99388759,-72.30072599,Camaná,Arequipa
-QAuqu1,"Quebrada Auquiato, downstream of the wetland system discharge and approximately 20 m upstream of the confluence with the Río Chaviña",-14.97050517,-73.90765068,Yauca,Arequipa
-QAñas,Quebrada Añashuayco,-16.39924481,-71.6439908,Chili,Arequipa
-QAñas1,Quebrada Añashuayco,-16.42553029,-71.67513424,Chili,Arequipa
-QCaca2,"Río Cacachara, before the confluence with the Río Patara",-16.668838,-70.0653256,Tambo,Arequipa
-QCale2,nan,-16.24736217,-71.70061825,Chili,Arequipa
-QCcell1,"Quebrada Huaman Loma, just below ponds at Apumayo Mine",-14.9575286,-73.9306904,Yauca,Arequipa
-QChac1,Quebrada Chacaylla,-15.20802983,-72.89233978,Ocoña,Arequipa
-QChag1,Quebrada Chaguaya,,,Ocoña,Arequipa
-QChor1,Quebrada Chorunga,-15.90109635,-73.04188002,Ocoña,Arequipa
-QChor2,Quebrada Chorunga,-15.92133485,-73.06569269,Ocoña,Arequipa
-QCota1,"Quebrada Cotañani, before passing the Arutani SAC mine",-16.6395006,-70.0491032,Tambo,Arequipa
-QCota2,"Quebrada Cotañani, after passing the Arutani SAC mine",-16.6553838,-70.0574782,Tambo,Arequipa
-QElsa1,"Quebrada El Salto, downstream of Laguna Chumille - Arcata",-14.95197307,-72.32496097,Camaná,Arequipa
-QFull1,Quebrada Fullchunna,-15.45787768,-72.09641611,Camaná,Arequipa
-QFull2,Quebrada Fullchunna,-15.46055012,-72.08605234,Camaná,Arequipa
-QHuam,Quebrada Huamancute,,,Ocoña,Arequipa
-QHuam1,Quebrada Huamancute,,,Ocoña,Arequipa
-QJapa1,Quebrada Japaque,,,Ocoña,Arequipa
-QJapa2,Quebrada Japaque,,,Ocoña,Arequipa
-QLucm,Quebrada Lucmani,,,Chili,Arequipa
-QLuli1,Quebrada Luli,-15.26160712,-71.07328069,Camaná,Arequipa
-QLuli2,Quebrada Luli,-15.25950258,-71.08585334,Camaná,Arequipa
-QMarg1,"Quebrada Margaritani, at the headwaters",-16.5622231,-70.186943,Tambo,Arequipa
-QMarg2,"Quebrada Margaritani, downstream of the confluence with Quebrada Apostoloni",-16.5642987,-70.2402326,Tambo,Arequipa
-QMuyl,nan,-16.67539427,-70.73164592,Tambo,Arequipa
-QOyoo,nan,-16.16995936,-70.58215779,Tambo,Arequipa
-QPata,Quebrada Patarí,,,Ocoña,Arequipa
-QPata1,Quebrada Patarí,,,Ocoña,Arequipa
-QPino1,Quebrada Piñog,-15.77615259,-72.88616205,Ocoña,Arequipa
-QPuma1,Quebrada Pumayo,-15.02718405,-72.15800746,Camaná,Arequipa
-QPuma2,Quebrada Pumayo,-15.02322551,-72.13835947,Camaná,Arequipa
-QQueu,"Quebrada Queullijahuiere, before the confluence with Quebrada Margaritani",-16.5634934,-70.2388686,Tambo,Arequipa
-QRedo1,Quebrada Redonda,-14.73282387,-72.71089746,Ocoña,Arequipa
-QRedo2,Quebrada Redonda,-14.7408406,-72.71847308,Ocoña,Arequipa
-QRedo3,Quebrada Redonda,,,Ocoña,Arequipa
-QRmar1,nan,-17.01138416,-71.79751192,Tambo,Arequipa
-QRmar2,nan,-17.01154638,-71.80016115,Tambo,Arequipa
-Qceme,Quebrada Cementerio,,,Chili,Arequipa
-RAcall,Río Aguas Calientes,,,Ocoña,Arequipa
-RAmar,nan,-16.63490266,-71.05177127,Tambo,Arequipa
-RAnda,nan,-16.4082437,-71.42286039,Chili,Arequipa
-RAnda(2),"Río Andagua, from the Bocatoma Andagua",-15.4651372,-72.39005959,Camaná,Arequipa
-RAnda1,"Río Andagua, upstream from Laguna Chachas",-15.52331713,-72.27720108,Camaná,Arequipa
-RAnta,"Río Antajarane, at the Pasto Grande capacity station",-16.713593,-70.1838422,Tambo,Arequipa
-RArca1,"Río Arcata, at the exit from Laguna Arcata",-15.0586635,-72.28517832,Camaná,Arequipa
-RArma3,Río Arma,,,Ocoña,Arequipa
-RAtun,Río Arma,-15.5033429,-72.83173839,Ocoña,Arequipa
-RBlan1,"Río Blanco, downstream of the Chuquibamba hydroelectric plant",-15.78552998,-72.65603823,Camaná,Arequipa
-RCH-08,Río Chili,,,Chili,Arequipa
-RCaca1,"Río Cacamayo, upstream of the U.P. Shila Mining",-15.38438255,-72.16699047,Camaná,Arequipa
-RCaca1-A,Río Cacamayo,-15.35767149,-72.14958367,Camaná,Arequipa
-RCaca1-B,Río Cacamayo,-15.34369425,-72.1084522,Camaná,Arequipa
-RCaca2,"Río Cacamayo, downstream of Tailings Dam No. 4 of U.P. Shila Mining",-15.34026716,-72.09699685,Camaná,Arequipa
-RCama1,"Río Camaná, from the Bocatoma El Brazo",-16.54296748,-72.70105539,Camaná,Arequipa
-RCama2,"Río Camaná, Montes Nuevos sector before entering the sea",-16.62761504,-72.75981218543596,Camaná,Arequipa
-RCanc1,nan,-16.45614332,-71.50078384,Chili,Arequipa
-RCapi1,"Río Capiza, before the confluence with the Río Colca",-15.84936895,-72.44397367,Camaná,Arequipa
-RCaru1,"Río Carumas, 1 km before the confluence with the Río Putina",-16.7687042,-70.7246674,Tambo,Arequipa
-RCaru2,"Río Carumas, 1 km after the confluence with the Río Putina",-16.7609062,-70.7321852,Tambo,Arequipa
-RCceñ1,"Quebrada Jailpasca, downstream of the U.M. Apumayo-Sector Chaquipampa",-14.97910733,-73.94135441,Yauca,Arequipa
-RChac1,Quebrada Chacaylla,,,Ocoña,Arequipa
-RChac2,nan,-16.65539715,-71.17808481,Tambo,Arequipa
-RChal1,"Río Challa, upstream of the 4880 CEDIMIN mine entrance, Choco district",-15.44792929,-72.12161095,Camaná,Arequipa
-RChal1-A,Río Challa,-15.46149741,-72.11771741,Camaná,Arequipa
-RChal1-B,Río Challa,-15.46244155,-72.12295622,Camaná,Arequipa
-RChal2,"Río Challa, downstream of level 4880, Choco district",-15.46379081,-72.13158839,Camaná,Arequipa
-RChall1,Río Challahuire,-14.96610543,-72.32772172,Camaná,Arequipa
-RChic,Río Chichas,-15.59414222,-73.08932848,Ocoña,Arequipa
-RChil,Río Chili,,,Chili,Arequipa
-RChil1,"Río Chilcaymarca, upstream of the Rampa Mario Bridge",-15.25959689,-72.3693364,Camaná,Arequipa
-RChil2," 51 / 5,000 Río Chilcaymarca, downstream of the Rampa Raúl sector",-15.27817962,-72.35191794,Camaná,Arequipa
-RChil4,Río Chili,-16.41784335,-71.55264513,Chili,Arequipa
+RSumb1,Río Sumbay,-15.83853574,-71.08831423,Chili,Arequipa
 RChil5,Río Chili,-16.40233467,-71.72935711,Chili,Arequipa
-RChil6,Río Chili,,,Chili,Arequipa
-RChil7,Río Chili,-16.4526367,-71.57916743,Chili,Arequipa
-RChil8,Río Chili,-16.42662651,-71.67486851,Chili,Arequipa
-RChil9,Aguada Blanca Reservoir,,,Chili,Arequipa
-RChiri,"Chirimayune Dam, at the reservior exit",-16.4480355,-70.6036339,Tambo,Arequipa
-RChoc,nan,-16.655064,-71.17797795,Tambo,Arequipa
-RChor1,Quebrada Chorunga,,,Ocoña,Arequipa
-RChor2,Quebrada Chorunga,,,Ocoña,Arequipa
-RColc,"Río Colca, before entering the Condoroma Dam",-15.49618812,-71.20468429,Camaná,Arequipa
-RColc1,"Río Colca, at the outlet of the Condoroma Dam",-15.38228997,-71.28896755,Camaná,Arequipa
-RColc2,"Río Colca, before entering the Bocatoma de Tuti",-15.5343069,-71.53822914,Camaná,Arequipa
-RColc3,"Río Colca, from the Tapay Bridge",-15.59355051,-72.00052328,Camaná,Arequipa
-RColc4,"Río Colca,before the confluence with the Río Capiza",-15.84812217,-72.44318686,Camaná,Arequipa
-RColc5,Río Colca,-15.6299647,-71.79261504,Camaná,Arequipa
-RCond,"Río Condoroma, before entering the Condoroma Dam",-15.39542761,-71.23826364,Camaná,Arequipa
-RCond1,Río Condoroma,-15.26160712,-71.07328069,Camaná,Arequipa
-RCora,"Río Coralaque, about 5 km upstream from the town Pachas ",-16.5073025,-70.7059372,Tambo,Arequipa
+RVito1,Río Vítor,-16.51630004,-71.95304828,Chili,Arequipa
+RPolo2,,-16.56320345,-71.3674677,Chili,Arequipa
+RYara1,,-16.49179907,-71.52678158,Chili,Arequipa
+RCanc1,,-16.45614332,-71.50078384,Chili,Arequipa
+QAñas,Quebrada Añashuayco,-16.39924481,-71.6439908,Chili,Arequipa
+QCale2,,-16.24736217,-71.70061825,Chili,Arequipa
+RYura2,,-16.24419853,-71.71071883,Chili,Arequipa
+RPich1,,-16.04388201,-71.91584918,Chili,Arequipa
+Punto Villa Hermosa,,-16.42754189,-71.56246752,Chili,Arequipa
+Punto Arancota,,-16.44806776,-71.57538189,Chili,Arequipa
+Punto Puente Tiabaya,,-16.45539103,-71.59675379,Chili,Arequipa
+Puento Huayco,,-16.43221767,-71.62767551,Chili,Arequipa
+Palca (Chili y Yura),,,,Chili,Arequipa
+Palca (Rio Vitor),,,,Chili,Arequipa
+Moroco,,,,Chili,Arequipa
+Puente Sotillo,,,,Chili,Arequipa
+Ophellan,,,,Chili,Arequipa
+Rio Siguas,,,,Chili,Arequipa
+Charcani,,,,Chili,Arequipa
+Canal Polvora-Chicas,,,,Chili,Arequipa
+Puente San Martin,,,,Chili,Arequipa
+Alata,,,,Chili,Arequipa
+Manantial La Paccha,,,,Chili,Arequipa
+Manantial Canuma,,,,Chili,Arequipa
+Manantial Orihuela,,,,Chili,Arequipa
+Manantial Totorani,,,,Chili,Arequipa
+Rio Yura,,,,Chili,Arequipa
+Filtr.  Aguas Calientes,,,,Chili,Arequipa
+Filtr. Los Banos,,,,Chili,Arequipa
+Palca,,,,Chili,Arequipa
+Socabon,,,,Chili,Arequipa
+Cosio - Santa Rosa,,,,Chili,Arequipa
+Puente Grau,,,,Chili,Arequipa
+Puente Vallecito,,,,Chili,Arequipa
+Puente Tingo,,,,Chili,Arequipa
+Ingreso Represa Aguada Blanca,,,,Chili,Arequipa
+Charcani II Santuario (Rio),,,,Chili,Arequipa
+Puente Bajo Grau (Rio),,,,Chili,Arequipa
+Puente Tingo (Rio),,,,Chili,Arequipa
+Puente Tiabaya (Rio),,,,Chili,Arequipa
+Puente Uchumayo (Rio),,,,Chili,Arequipa
+RW10. Chili 2A,,-16.16995936,-70.58215779,Chili,Arequipa
+RW11. Chili 2B,,-16.1403143,-70.48839175,Chili,Arequipa
+RW12. Chili 3A,,-16.1537165,-70.4623931,Chili,Arequipa
+RW13. Chili 3B,,-16.10120536,-70.28253585,Chili,Arequipa
+RW14. Chili 4A Panamerican bridge,,-16.13898766,-70.34959118,Chili,Arequipa
+RW15. Chili 4B Panamerican bridge,,-16.67539427,-70.73164592,Chili,Arequipa
+RW8. Chili 1A,,-16.1694448,-70.66385567,Chili,Arequipa
+RW9. Chili 1B,,-16.17007519,-70.66298194,Chili,Arequipa
+ROcon1,Río Ocoña,-15.72205,-73.08496755,Ocoña,Arequipa
+ROcon2,Río Ocoña,-15.99177598,-73.17369962,Ocoña,Arequipa
+ROcon3,Río Ocoña,-16.45210601,-73.11169517,Ocoña,Arequipa
+QPino1,Quebrada Piñog,-15.77588679,-72.88577292,Ocoña,Arequipa
+RChic,Río Chichas,-15.59396336,-73.08954458,Ocoña,Arequipa
+QChac1,Quebrada Chacaylla,-15.20802983,-72.89233978,Ocoña,Arequipa
+QRedo1,Quebrada Redonda,-14.73285973,-72.71086923,Ocoña,Arequipa
 RCota1,Río Cotahuasi,-15.12676119,-72.76624666,Ocoña,Arequipa
 RCota2,Río Cotahuasi,-15.14352917,-72.78445124,Ocoña,Arequipa
 RCota3,Río Cotahuasi,-15.56996513,-73.11816257,Ocoña,Arequipa
-RCruc,nan,-16.1537165,-70.4623931,Tambo,Arequipa
-RCusa1,Quebrada Cusama,,,Ocoña,Arequipa
-RCush1,Río Cushpa,,,Ocoña,Arequipa
-REsqu,nan,-16.66025687,-71.1729944,Tambo,Arequipa
-RGran1,"Río Grande, from the Huario Bridge",-15.91618665,-72.55084689,Camaná,Arequipa
-RHhua1,Río Huanca Huanca,,,Ocoña,Arequipa
-RHhua2,Río Huanca Huanca,,,Ocoña,Arequipa
 RHuan1,Río Pacapausa,-14.8942865,-73.39675374,Ocoña,Arequipa
 RHuan2,Río Huanca Huanca,-15.13533668,-73.33474646,Ocoña,Arequipa
-RIchu,"Río Ichuna, upstream of the village Anjahua",-16.145778,-70.6150705,Tambo,Arequipa
-RIchu1,"Río Ichuna, upstream of the village Anjahua",-16.17007519,-70.66298194,Tambo,Arequipa
-RItap,nan,-16.1403143,-70.48839175,Tambo,Arequipa
-RItañ1,"Quebrada Aurupata, downstream of the Apumayo mining activity.",-14.93450658,-73.9186457,Yauca,Arequipa
-RJaco,"Río Cacachara, before the confluence with the Río Patara",-16.6699465,-70.0641877,Tambo,Arequipa
-RJaco1,"Río Jacosive, before the confluence with the Río Cacachara",-16.6699465,-70.0641877,Tambo,Arequipa
-RKenq1,Río Aguas Calientes,,,Ocoña,Arequipa
-RLaMi1,Río La Mina,,,Chili,Arequipa
-RLami2,Río La Mina,,,Chili,Arequipa
-RLihu2,Río Lihualla,-16.03901358,-71.87920078,Chili,Arequipa
-RLlut1,Río Huasamayo,,,Chili,Arequipa
-RMaje1,"Río Majes, from the Huancarqui Bridge",-16.07815917,-72.48199727980054,Camaná,Arequipa
-RMaje2,"Río Majes, from the Punta Colorada Bridge",-16.27542698,-72.45179533,Camaná,Arequipa
-RMama1,"Río Mamacocha, exit from Laguna Mamacocha",-15.67911281,-72.24431438,Camaná,Arequipa
 RMara1,Río Marán,-15.5717282,-73.1193305,Ocoña,Arequipa
-RMillo,"Río Millojahuira, at the Pasto Grande capacity station",-16.6893996,-70.1992787,Tambo,Arequipa
-RMirm1,Río Mirmaca,-15.25062249,-73.36053134,Ocoña,Arequipa
-ROcon1,Río Ocoña,-15.72205,-73.08496755,Ocoña,Arequipa
-ROcon2,Río Ocoña,-15.99130058,-73.17517999,Ocoña,Arequipa
-ROcon3,Río Ocoña,-16.45210601,-73.11169517,Ocoña,Arequipa
-ROmat,"Río Omate, before the confluence with the Río Tambo",:-16.7657615,-71.0067817,Tambo,Arequipa
-ROrco1,"Río Orcopampa, headwaters of the Río Orcopampa",-15.10478029,-72.19762068,Camaná,Arequipa
-ROrco2,"Río Orcopampa, from the Huilluco aerial canal",-15.30403245,-72.35203975,Camaná,Arequipa
-ROrco3,"Río Orcopampa, from the Huancarama Hydroelectric Intake",-15.1855274,-72.24989432,Camaná,Arequipa
-ROrco4,Río Orcopampa,-15.21816421,-72.3129205,Camaná,Arequipa
-ROyol1,Río Oyolo,-15.17016912,-73.18952433,Ocoña,Arequipa
-ROyol2,Río Oyolo,-15.26062599,-73.28190874,Ocoña,Arequipa
-RPaca1,Río Pacapausa,,,Ocoña,Arequipa
+RMirm1,Río Mirmaca,-15.25051996,-73.36134205,Ocoña,Arequipa
+ROyol1,Río Oyolo,-15.16943089,-73.1898749,Ocoña,Arequipa
+RPara1,Río Pararca,-15.21847324,-73.47452556,Ocoña,Arequipa
+QJapa1,Quebrada Japaque,,,Ocoña,Arequipa
+RChor1,Quebrada Chorunga,-15.90109635,-73.04188002,Ocoña,Arequipa
+RChor2,Quebrada Chorunga,-15.92133485,-73.06569269,Ocoña,Arequipa
+RCusp1,Río Cushpa,,,Ocoña,Arequipa
+RKenq1,Río Aguas Calientes,,,Ocoña,Arequipa
+QJapa2,Quebrada Japaque,,,Ocoña,Arequipa
+QHuam,Quebrada Huamancute,,,Ocoña,Arequipa
+QPata,Quebrada Patarí,,,Ocoña,Arequipa
+RCusa1,Quebrada Cusama,,,Ocoña,Arequipa
 RPall1,Río Suyamarca,,,Ocoña,Arequipa
-RPalt,"Río Paltiture, before the confluence with Río Ichuna",-16.1692868,-70.6639075,Tambo,Arequipa
-RPara1,Río Pararca,-15.21820261,-73.47460197,Ocoña,Arequipa
-RPata1,nan,-16.67012903,-70.06422177,Tambo,Arequipa
-RPata2,nan,-16.749231,-70.12109551,Tambo,Arequipa
-RPata3,"Río Patara, at the Pasto Grande capacity station",-16.75322,-70.1559915,Tambo,Arequipa
-RPich1,nan,-16.04388201,-71.91584918,Chili,Arequipa
-RPolo2,nan,-16.56320345,-71.3674677,Chili,Arequipa
-RPuca,nan,-16.60351767,-71.20162545,Tambo,Arequipa
-RPuca1,"Río Pucamayo, upstream from the Puquina discharge",-16.6015592,-71.1944813,Tambo,Arequipa
-RPuca2,"Río Pucamayo, downstream from the Puquina discharge",-16.6436437,-71.1873314,Tambo,Arequipa
-RPull1,Río Pulio at confluence with Yauca,-15.13642726,-73.86136324,Yauca,Arequipa
-RPunr1,"Quebrada Millo, approximately 2 km downstream from the confluence of the Amaruyoc-Sector Tucsa ravine",-15.11407413,-73.73577404,Yauca,Arequipa
-RPuqu,"Río Puquina, upstream from the ""Tohata Bridge""",-16.6600832,-71.1729901,Tambo,Arequipa
-RPuti,"Río Putina, 1 km before the confluence with the Río Carumas",-16.7534912,-70.7252712,Tambo,Arequipa
-RQueu,"Quebrada Queullijahuiere,  before the confluence with the Río Auntaya",-16.5947478,-70.2980049,Tambo,Arequipa
-RQuil1,Río Quilca,-16.69072127,-72.40603831,Chili,Arequipa
-RSanA2,"Río San Antonio, downstream of the village Juncal",-16.1388198,-70.3498633,Tambo,Arequipa
+ROyol2,Río Oyolo,-15.26062599,-73.28190874,Ocoña,Arequipa
+RAtun,Río Arma,-15.5033429,-72.83173839,Ocoña,Arequipa
+RChac1,Quebrada Chacaylla,-16.60340421,-71.20124939,Ocoña,Arequipa
+QRedo2,Quebrada Redonda,-14.7408406,-72.71847308,Ocoña,Arequipa
+QHuam1,Quebrada Huamancute,,,Ocoña,Arequipa
+QPata1,Quebrada Patarí,,,Ocoña,Arequipa
+QChor2,Quebrada Chorunga,-15.92133485,-73.06569269,Ocoña,Arequipa
+QRedo3,Quebrada Redonda,,,Ocoña,Arequipa
+RAcall,Río Aguas Calientes,,,Ocoña,Arequipa
+RArma3,Río Arma,,,Ocoña,Arequipa
+RCush1,Río Cushpa,,,Ocoña,Arequipa
+RHhua1,Río Huanca Huanca,,,Ocoña,Arequipa
+RHhua2,Río Huanca Huanca,,,Ocoña,Arequipa
+QChor1,Quebrada Chorunga,-15.90109635,-73.04188002,Ocoña,Arequipa
+QChag1,Quebrada Chaguaya,,,Ocoña,Arequipa
+RPaca1,Río Pacapausa,,,Ocoña,Arequipa
+RTamb6,Río Tambo upstream from the intake of the Mejia Mollendo Cove,-17.04824093,-71.72356652,Tambo,Arequipa
+RTamb5,"Río Tambo, in the kelp and/or reed section",-17.03147055,-71.52785558,Tambo,Arequipa
+QMarg1,"Quebrada Margaritani, at the headwaters",-16.56239596,-70.18680965,Tambo,Arequipa
+QApos1,"Quebrada Apostoloni, upstream of the mining operations",-16.5755423,-70.18122003,Tambo,Arequipa
+QMarg2,"Quebrada Margaritani, downstream of the confluence with Quebrada Apostoloni",-16.56428023,-70.2403794,Tambo,Arequipa
+RTiti,"Río Titre, from below the ""Beautiful Bridge""",-16.54793316,-70.38492605,Tambo,Arequipa
+RTamb1,"Río Tambo, downstream of the confluence with Quebrada Yunga and Yunga Point",-16.19236052,-70.68478133,Tambo,Arequipa
+RPalt,"Río Paltiture, before the confluence with Río Ichuna",-16.1694448,-70.66385567,Tambo,Arequipa
+Rlchu1,,-16.17007519,-70.66298194,Tambo,Arequipa
+QOyoo,,-16.16995936,-70.58215779,Tambo,Arequipa
+RItap,,-16.1403143,-70.48839175,Tambo,Arequipa
+RCruc,,-16.1537165,-70.4623931,Tambo,Arequipa
 RSana1,"Río San Antonio, downstream of the village Juncal",-16.13898766,-70.34959118,Tambo,Arequipa
 RSana2,"Río San Antonio, downstream of the village Juncal",-16.10120536,-70.28253585,Tambo,Arequipa
-RSang1,"Río Sangarara, approximately 200m downstream from Sangarara Bridge",-14.97896499,-73.81330496,Yauca,Arequipa
-RSigu1,Río Siguas,-16.19238013,-72.04711116,Chili,Arequipa
-RSigu2,Río Siguas,-16.39811392,-72.16270602,Chili,Arequipa
-RSumb1,Río Sumbay,-15.83853574,-71.08831423,Chili,Arequipa
-RSumb3,Río Sumbay,-15.86175849,-71.1572375,Chili,Arequipa
-RSumb4,Río Sumbay,-16.06383021,-71.36298345,Chili,Arequipa
-RTamb1,"Río Tambo, downstream of the confluence with Quebrada Yunga and Yunga Point",-16.1959688,-70.6873348,Tambo,Arequipa
-RTamb2,"Río Tambo, upstream of the village Lucco",-16.3179302,-70.7427575,Tambo,Arequipa
-RTamb3,"Río Tambo, at the elevation of the village Chachagen",-16.4683716,-70.8199083,Tambo,Arequipa
-RTamb4,"Río Tambo, below the ""Chorro Bridge""",-16.775303,-70.9107607,Tambo,Arequipa
-RTamb5,"Río Tambo, in the kelp and/or reed section",-17.027051,-71.5361724,Tambo,Arequipa
-RTamb5A,Río Tambo at the Santa Rosa bridge,-17.0288166,-71.6910346,Tambo,Arequipa
-RTamb6,Río Tambo upstream from the intake of the Mejia Mollendo Cove,-17.0489324,-71.7246099,Tambo,Arequipa
-RTamb7,"Río Tambo, upstream of the Pampa Blanca Bridge",-17.0728928,-71.7365654,Tambo,Arequipa
-RTamb8,"Río Tambo, upstream from the Freire Bridge",-17.1326611,-71.7714836,Tambo,Arequipa
-RTamb9,nan,,,Tambo,Arequipa
-RTapa1,"Río Taparza, 20 meters before the confluence with the Río Tipán",-15.76360781,-72.46843519,Camaná,Arequipa
-RTast1,"Río Tastamayo, approximately 40 m downstream from the confluence of the Tastamayo, Jollpa and Paccha streams",-15.05433254,-73.74206184,Yauca,Arequipa
-RTinG1,Río Tingo Grande,-16.45993648,-71.57389118,Chili,Arequipa
-RTipa1,"Río Tipán, 20 meters before the Capiza bridge",-15.7632253,-72.46894364,Camaná,Arequipa
-RTiti,"Río Titre, from below the ""Beautiful Bridge""",-16.5480351,-70.3845084,Tambo,Arequipa
+QMuyl,,-16.67539427,-70.73164592,Tambo,Arequipa
+RCora,"Río Coralaque, about 5 km upstream from the town Pachas ",-16.53762221,-70.6822952,Tambo,Arequipa
+RTamb2,"Río Tambo, upstream of the village Lucco",-16.3174025,-70.7417328,Tambo,Arequipa
+RUbin,"Río Ubinas, before the confluence with the Río Tambo",-16.4368992,-70.81139966,Tambo,Arequipa
+RTamb4,"Río Tambo, below the ""Chorro Bridge""",-16.77610711,-70.91602076,Tambo,Arequipa
+ROmat,"Río Omate, before the confluence with the Río Tambo",-16.76365932,-71.00590979,Tambo,Arequipa
+RVaga1,"Río Vagabundo, befre the Pampa Dolores and Río Coralaques",-16.59114794,-71.03503156,Tambo,Arequipa
+RVaga2,"Río Vagabundo, the water above the hot springs",-16.60979076,-71.03744866,Tambo,Arequipa
+RAmar,,-16.63504572,-71.05192274,Tambo,Arequipa
+REsqu,,-16.66031991,-71.17301386,Tambo,Arequipa
+RChoc,,-16.655064,-71.17797795,Tambo,Arequipa
+RChac2,,-16.65539715,-71.17808481,Tambo,Arequipa
+QAcos1,"Quebrada Acosiri, before passing the Aruntani SAC mine",-16.65041492,-70.02677702,Tambo,Arequipa
+QAcos2,"Quebrada Acosiri, after the mining operations",-16.65491665,-70.05548336,Tambo,Arequipa
+QCota1,"Quebrada Cotañani, before passing the Arutani SAC mine",-16.63885268,-70.04883251,Tambo,Arequipa
+QCota2,"Quebrada Cotañani, after passing the Arutani SAC mine",-16.65561055,-70.05766248,Tambo,Arequipa
+RPata1,,-16.67012903,-70.06422177,Tambo,Arequipa
+RPata2,,-16.749231,-70.12109551,Tambo,Arequipa
+RPata3,"Río Patara, at the Pasto Grande capacity station",-16.75340365,-70.1560358,Tambo,Arequipa
+RMillo,"Río Millojahuira, at the Pasto Grande capacity station",-16.82508972,-70.12763123,Tambo,Arequipa
+RAnta,"Río Antajarane, at the Pasto Grande capacity station",-16.7152133,-70.17115896,Tambo,Arequipa
+RTocc,"Río Tocco, at the Pasto Grande capacity station. ",-16.68975429,-70.19927751,Tambo,Arequipa
+CPast,Pasto Grande Canal at the reservior exit,-16.7222985,-70.23038521,Tambo,Arequipa
+PHuma,Partidor Humalso ,-16.83873671,-70.55164832,Tambo,Arequipa
+RPuti,"Río Putina, 1 km before the confluence with the Río Carumas",-16.75281885,-70.72394114,Tambo,Arequipa
+RCaru1,"Río Carumas, 1 km before the confluence with the Río Putina",-16.7684451,-70.72472911,Tambo,Arequipa
+RIchu1,"Río Ichuna, upstream of the village Anjahua",-16.17007519,-70.66298194,Tambo,Arequipa
 RTiti1,"Río Titre, from below the ""Beautiful Bridge""",-16.548079,-70.38473969,Tambo,Arequipa
-RTocc,"Río Tocco, at the Pasto Grande capacity station. ",-16.8250318,-70.1275504,Tambo,Arequipa
-RToto,Río Totorani,,,Chili,Arequipa
-RUbin,"Río Ubinas, before the confluence with the Río Tambo",-16.4344806,-70.8195359,Tambo,Arequipa
-RUmac,Río Umachulco,-15.22804854,-72.385842,Camaná,Arequipa
-RVaga1,"Río Vagabundo, before the Pampa Dolores and Río Coralaques",-16.5913736,-70.9692416,Tambo,Arequipa
-RVaga2,"Río Vagabundo, the water above the hot springs",-16.6095194,-71.0373492,Tambo,Arequipa
-RVito1,Río Vítor,-16.51630004,-71.95304828,Chili,Arequipa
-RVito2,Río Vítor,-16.59014027,-72.0092883,Chili,Arequipa
-RW10. Chili 2A,nan,-16.16995936,-70.58215779,Chili,Arequipa
-RW11. Chili 2B,nan,-16.1403143,-70.48839175,Chili,Arequipa
-RW12. Chili 3A,nan,-16.1537165,-70.4623931,Chili,Arequipa
-RW13. Chili 3B,nan,-16.10120536,-70.28253585,Chili,Arequipa
-RW14. Chili 4A Panamerican bridge,nan,-16.13898766,-70.34959118,Chili,Arequipa
-RW15. Chili 4B Panamerican bridge,nan,-16.67539427,-70.73164592,Chili,Arequipa
-RW8. Chili 1A,nan,-16.1694448,-70.66385567,Chili,Arequipa
-RW9. Chili 1B,nan,-16.17007519,-70.66298194,Chili,Arequipa
-RYara1,nan,-16.49179907,-71.52678158,Chili,Arequipa
-RYauc1,"Río Acaville,  20 km east of confluence with Yauca",-15.40524926,-74.23959772,Yauca,Arequipa
-RYauc2,"Río Yauca, approximately 30 m downstream from the drinking water collection point of the Jaqui district",-15.40557422,-74.39221218,Yauca,Arequipa
-RYauc3,"Río Yauca, Mal Paso sector (Bocatoma Mochica)",-15.51271591,-74.46718064,Yauca,Arequipa
-RYauc4,"Río Yauca, 2.5 km from outlet into Pacific Ocean",-15.67805383,-74.52514068,Yauca,Arequipa
-RYura2,nan,-16.24419853,-71.71071883,Chili,Arequipa
-RYura3,Río Yura,,,Chili,Arequipa
-Rio Siguas,nan,,,Chili,Arequipa
-Rio Yura,nan,,,Chili,Arequipa
-Rlchu1,nan,-16.17007519,-70.66298194,Tambo,Arequipa
-Socabon,nan,,,Chili,Arequipa
+RPuca,,-16.60351767,-71.20162545,Tambo,Arequipa
+Qoyoo,,-16.16999543,-70.58216743,Tambo,Arequipa
+Apos1,,-16.5623866,-70.18686582,Tambo,Arequipa
+RTamb3,"Río Tambo, at the elevation of the village Chachagen",-16.44752819,-70.81321182,Tambo,Arequipa
+RJaco1,"Río Cacachara, before the confluence with the Río Patara",-16.67014686,-70.06426876,Tambo,Arequipa
+RCaru2,"Río Carumas, 1 km after the confluence with the Río Putina",-16.76099929,-70.73225921,Tambo,Arequipa
+RTamb7,"Río Tambo, upstream of the Pampa Blanca Bridge",-17.03294897,-71.52081514,Tambo,Arequipa
+QRmar1,,-17.01138416,-71.79751192,Tambo,Arequipa
+QRmar2,,-17.01154638,-71.80016115,Tambo,Arequipa
+MSDom1,,-17.09924525,-71.76109995,Tambo,Arequipa
+LMej1,,-17.13328138,-71.87893509,Tambo,Arequipa
+LISur1,,-17.14787888,-71.8652408,Tambo,Arequipa
+LISur2,,-17.15173431,-71.86081036,Tambo,Arequipa
+LICen1,,-17.14317021,-71.86997727,Tambo,Arequipa
+LINor1,,-17.13529573,-71.87571664,Tambo,Arequipa
+LINor2,,-17.13570306,-71.87564778,Tambo,Arequipa
+LBoq1,,-17.1624039,-71.84959891,Tambo,Arequipa
+CAT-01,,-17.07199506,-71.73678404,Tambo,Arequipa
+CAEMM-01,,-17.09834251,-71.8942753,Tambo,Arequipa
+CAEMM-02,,-17.06080755,-71.73397323,Tambo,Arequipa
+CAEMM-03,,-17.02661197,-72.002528,Tambo,Arequipa
+CAEMM-04,,-17.06662262,-71.76931355,Tambo,Arequipa
+CAPB-01,,-17.13816422,-71.77453287,Tambo,Arequipa
+RTamb5A,Río Tambo at the Santa Rosa bridge,-17.0288166,-71.6910346,Tambo,Arequipa
+QAgan,"Quebrada Agani, upstream O.M San Gabriel",-16.2142904,-70.5908221,Tambo,Arequipa
+RPuca1,"Río Pucamayo, upstream from the Puquina discharge",-16.6015592,-71.1944813,Tambo,Arequipa
+RPuca2,"Río Pucamayo, downstream from the Puquina discharge",-16.6436437,-71.1873314,Tambo,Arequipa
+RPuqu,"Río Puquina, upstream from the ""Tohata Bridge""",-16.6600832,-71.1729901,Tambo,Arequipa
+RTamb8,"Río Tambo, upstream from the Freire Bridge",-17.1326611,-71.7714836,Tambo,Arequipa
+RTamb9,,,,Tambo,Arequipa
+QAnsa,"Quebrada Ansamani, before the confluence with Río Ichuna",-16.1489845,-70.6271587,Tambo,Arequipa
+RIchu,"Río Ichuna, upstream of the village Anjahua",-16.145778,-70.6150705,Tambo,Arequipa
+RJaco,"Río Cacachara, before the confluence with the Río Patara",-16.6699465,-70.0641877,Tambo,Arequipa
+QQueu,"Quebrada Queullijahuiere, begore the confluence with Quebrada Margaritani",-16.5634934,-70.2388686,Tambo,Arequipa
+RQueu,"Quebrada Queullijahuiere,  before the confluence with the Río Auntaya",-16.5947478,-70.2980049,Tambo,Arequipa
+RChiri,"Chirimayune Dam, at the reservior exit",-16.4480355,-70.6036339,Tambo,Arequipa
+RCaur2,"Río Carumas, 1 km after the confluence with the Río Putina",-16.7609062,-70.7321852,Tambo,Arequipa
+QApos2,"Quebrada Apostoloni, below the union of the north and south apostoloni",-16.5751535,-70.2063661,Tambo,Arequipa
+RSang1,"Río Sangarara, approximately 200m downstream from Sangarara Bridge",-14.9789649879267,-73.8133049646461,Yauca,Arequipa
+RYauc1,"Río Acaville,  20 km east of confluence with Yauca",-15.4052492565805,-74.2395977240959,Yauca,Arequipa
+RItañ1,"Quebrada Aurupata, downstream of the Apumayo mining activity.",-14.9345065839441,-73.9186456975872,Yauca,Arequipa
+RCceñ1,Quebrada Jailpasca. downstream of the U.M. Apumayo-Sector Chaquipampa,-14.97910733,-73.94135441,Yauca,Arequipa
+RYauc2,"Río Yauca, approximately 30 m downstream from the drinking water collection point of the Jaqui district",-15.4055742203094,-74.3922121789378,Yauca,Arequipa
+RYauc3,"Río Yauca, 8.5 km downstream from the confluence with Acaville",-15.5127159078509,-74.4671806401195,Yauca,Arequipa
+QAuqu1,"Quebrada Auquiato, downstream of the wetland system discharge and approximately 20 m upstream of the confluence with the Río Chaviña",-14.9705051671192,-73.9076506777178,Yauca,Arequipa
+RPull1,Río Pulio at confluence with Yauca,-15.1364272582968,-73.8613632366678,Yauca,Arequipa
+RPunr1,"Quebrada Millo, approximately 2 km downstream from the confluence of the Amaruyoc-Sector Tucsa ravine",-15.1140741348157,-73.7357740386575,Yauca,Arequipa
+RTast1,"Río Tastamayo, approximately 40 m downstream from the confluence of the Tastamayo. Jollpa and Paccha streams",-15.0543325360359,-73.7420618362826,Yauca,Arequipa
+LPall1,"At the Pallapalla lake outlet, headwaters of the Yauca",-14.7366388706443,-73.7497190818485,Yauca,Arequipa
+Lpall1,"At the Pallapalla lake outlet, headwaters of the Yauca",-14.7366388706443,-73.7497190818485,Yauca,Arequipa
+QCcell1,"Quebrada Huaman Loma, just below ponds at Apumayo Mine",-14.9575286,-73.9306904,Yauca,Arequipa
+RYauc4,"Río Yauca, 2.5 km from outlet into Pacific Ocean",-15.6780538281379,-74.5251406843894,Yauca,Arequipa

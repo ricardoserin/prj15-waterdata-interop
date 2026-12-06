@@ -33,7 +33,6 @@ def norm(s: str) -> str:
 
 
 def find_col(cols, patterns):
-    """Devuelve la primera columna cuyo nombre normalizado contiene cualquiera de los patrones."""
     norm_cols = [norm(c) for c in cols]
     for pat in patterns:
         for c, nc in zip(cols, norm_cols):
@@ -50,22 +49,19 @@ def to_num(x):
 def main() -> None:
     files = sorted(glob.glob(str(FOLDER / "*.xlsx")))
     obs_rows: list[tuple] = []
-    station_rows: list[dict] = []
+    station_map: dict[str, dict] = {}
 
     for f in files:
         xl = pd.ExcelFile(f)
         aq_sheet = next(s for s in xl.sheet_names if s.endswith("WQ Aqueous"))
-        st_sheet = next(s for s in xl.sheet_names if s.endswith("Stations"))
         aq = pd.read_excel(f, sheet_name=aq_sheet)
-        st = pd.read_excel(f, sheet_name=st_sheet)
 
         col_date = find_col(aq.columns, ["date sample collected"])
         col_station = find_col(aq.columns, ["station id code"])
         col_watershed = find_col(aq.columns, ["watershed"])
-        col_body = find_col(st.columns, ["body of water"])
-        col_lat = find_col(st.columns, ["latitude"])
-        col_lon = find_col(st.columns, ["longitude"])
-        col_stn_code = find_col(st.columns, ["station id code"])
+        col_lat = find_col(aq.columns, ["latitude"])
+        col_lon = find_col(aq.columns, ["longitude"])
+        col_body = find_col(aq.columns, ["body of water"])
 
         watershed = str(aq[col_watershed].dropna().iloc[0]) if col_watershed is not None else Path(f).stem.split("_")[0]
 
@@ -92,26 +88,26 @@ def main() -> None:
             code = str(r[col_station]).strip()
             if not code or pd.isna(r[col_date]):
                 continue
+            entry = station_map.setdefault(
+                code, {"code": code, "lat": None, "lon": None, "name": "", "basin": watershed, "region": "Arequipa"}
+            )
+            if pd.notna(r[col_lat]) and entry["lat"] is None:
+                entry["lat"] = float(r[col_lat])
+            if pd.notna(r[col_lon]) and entry["lon"] is None:
+                entry["lon"] = float(r[col_lon])
+            if pd.notna(r[col_body]) and not entry["name"]:
+                entry["name"] = str(r[col_body])[:200]
+
             for c, var in col_to_var.items():
                 v = r[c]
                 if pd.notna(v):
                     obs_rows.append((code, r[col_date], var, float(v)))
 
-        for _, r in st.iterrows():
-            station_rows.append({
-                "code": str(r[col_stn_code]).strip(),
-                "name": str(r[col_body])[:200] if col_body is not None else "",
-                "lat": r[col_lat],
-                "lon": r[col_lon],
-                "basin": watershed,
-                "region": "Arequipa",
-            })
-
     obs = pd.DataFrame(obs_rows, columns=["estacion", "fecha", "variable", "valor"])
     obs = obs.groupby(["estacion", "fecha", "variable"], as_index=False).agg(valor=("valor", "mean"))
 
-    stn = pd.DataFrame(station_rows).drop_duplicates("code")
-    stn = stn.groupby("code", as_index=False).first()
+    stn = pd.DataFrame(list(station_map.values()))
+    stn = stn[["code", "name", "lat", "lon", "basin", "region"]]
 
     stn.to_csv(OUT / "arequipa_agua_stations.csv", index=False)
     obs.to_csv(OUT / "arequipa_agua_obs.csv", index=False)
@@ -121,6 +117,9 @@ def main() -> None:
     print("observaciones:", len(obs))
     print("rango fechas:", obs["fecha"].min(), "a", obs["fecha"].max())
     print("por variable:", obs["variable"].value_counts().to_dict())
+    # Sanity: toda observación tiene estación
+    missing = set(obs["estacion"]) - set(stn["code"])
+    print("estaciones huérfanas en obs:", len(missing))
 
 
 if __name__ == "__main__":
