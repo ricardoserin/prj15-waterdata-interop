@@ -31,7 +31,7 @@ N_TRIALS = 8             # ensayos Optuna por pliegue (artículo)
 SYNTHETIC_YEARS = [2020, 2021, 2022, 2023, 2024, 2025]
 GEMSTAT_YEARS = [2017, 2018, 2019, 2021, 2022]
 
-COLS = ("Persistencia", "LR", "RF", "XGB", "Voting")
+COLS = ["Persistencia", "LR", "RF", "XGB", "Voting"]
 _SHORT = {"Regresión logística": "LR", "Bosque aleatorio": "RF", "XGBoost": "XGB", "Votación suave": "Voting"}
 
 
