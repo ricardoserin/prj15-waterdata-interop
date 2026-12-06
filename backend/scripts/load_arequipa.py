@@ -31,6 +31,9 @@ def _sha256(path: Path) -> str:
 def main() -> None:
     stn = pd.read_csv(STATIONS_CSV)
     obs = pd.read_csv(OBS_CSV)
+    stn["lat"] = pd.to_numeric(stn["lat"], errors="coerce")
+    stn["lon"] = pd.to_numeric(stn["lon"], errors="coerce")
+    obs["valor"] = pd.to_numeric(obs["valor"], errors="coerce")
 
     with SessionLocal() as db:
         source = db.execute(select(Source).where(Source.code == SOURCE_CODE)).scalar_one_or_none()
@@ -108,7 +111,7 @@ def main() -> None:
             db.add(
                 Station(
                     code=row["code"],
-                    name=str(row["name"])[:200] if pd.notna(row["name"]) else row["code"],
+                    name=(str(row["name"])[:200] if pd.notna(row["name"]) and str(row["name"]).strip().lower() not in ("nan", "") else row["code"]),
                     source_id=source.id,
                     station_type="superficie",
                     latitude=float(row["lat"]) if pd.notna(row["lat"]) else mean_lat,
