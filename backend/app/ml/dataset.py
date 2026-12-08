@@ -30,14 +30,17 @@ class Dataset:
     y: pd.Series
     groups: pd.Series
     dates: pd.Series
+    target_dates: pd.Series | None = None
     meta: dict = field(default_factory=dict)
 
     def split(self, cutoff: datetime) -> tuple["Dataset", "Dataset"]:
         train = self.dates < cutoff
         test = ~train
         return (
-            Dataset(self.X[train], self.y[train], self.groups[train], self.dates[train], self.meta),
-            Dataset(self.X[test], self.y[test], self.groups[test], self.dates[test], self.meta),
+            Dataset(self.X[train], self.y[train], self.groups[train], self.dates[train],
+                    self.target_dates[train] if self.target_dates is not None else None, self.meta),
+            Dataset(self.X[test], self.y[test], self.groups[test], self.dates[test],
+                    self.target_dates[test] if self.target_dates is not None else None, self.meta),
         )
 
     def _subset(self, mask) -> "Dataset":
@@ -46,6 +49,7 @@ class Dataset:
             y=self.y[mask].reset_index(drop=True),
             groups=self.groups[mask].reset_index(drop=True),
             dates=self.dates[mask].reset_index(drop=True),
+            target_dates=self.target_dates[mask].reset_index(drop=True) if self.target_dates is not None else None,
             meta=self.meta,
         )
 
@@ -107,7 +111,16 @@ def build(
     min_non_null: float = 0.35,
     threshold: float | None = None,
     source: str | None = None,
+    split_cutoff: datetime | None = None,
 ) -> Dataset:
+    """Construye el conjunto de modelado.
+
+    Si se proporciona ``split_cutoff``, el protocolo «limpio» (corrección FON-01) se activa:
+    - se excluyen del conjunto las filas cuyo mes de origen es anterior al corte pero cuya
+      etiqueta (siguiente visita) cae en el período de prueba;
+    - el filtro de disponibilidad (≥ min_non_null) y la imputación de la altitud se calculan
+      únicamente con las filas de entrenamiento (origen y etiqueta anteriores al corte).
+    """
     if threshold is None:
         var = db.execute(select(Variable).where(Variable.code == TARGET)).scalar_one_or_none()
         threshold = float(var.eca_max) if var is not None and var.eca_max else ECA_DBO5
@@ -173,24 +186,41 @@ def build(
     data["y"] = (data["target_value"] > threshold).astype(int)
 
     base_features = [TARGET, "lag1", "lag2", "roll3", "history"]
+
+    fit_mask = None
+    if split_cutoff is not None:
+        cutoff = pd.Timestamp(split_cutoff)
+        # purga: origen < corte y etiqueta >= corte
+        keep = (data["month"] >= cutoff) | (data["next_month"] < cutoff)
+        fit_mask = (data["month"] < cutoff) & (data["next_month"] < cutoff)
+        data = data[keep].copy()
+        fit_mask = fit_mask.loc[data.index]
+
     others = [
         c
         for c in pivot.columns
         if c not in (TARGET, "station_id", "station_code", "altitude_m", "month", "target_value", "next_month", "horizon", "y")
         and c not in base_features
-        and data[c].notna().mean() >= min_non_null
+        and (data[c].notna().mean() >= min_non_null if fit_mask is None
+             else data.loc[fit_mask, c].notna().mean() >= min_non_null)
     ]
     features = base_features + others + ["month_sin", "month_cos", "altitude_m"]
 
     data = data.dropna(subset=[TARGET, "target_value"]).copy()
     data["month_sin"] = np.sin(2 * np.pi * data["month"].dt.month / 12)
     data["month_cos"] = np.cos(2 * np.pi * data["month"].dt.month / 12)
-    data["altitude_m"] = data["altitude_m"].fillna(data["altitude_m"].median())
+    if fit_mask is not None:
+        fit_mask = fit_mask.loc[data.index]
+        alt_med = data.loc[fit_mask, "altitude_m"].median() if fit_mask.any() else data["altitude_m"].median()
+    else:
+        alt_med = data["altitude_m"].median()
+    data["altitude_m"] = data["altitude_m"].fillna(alt_med)
 
     X = data[features].astype(float)
     y = data["y"].astype(int)
     groups = data["station_code"]
     dates = data["month"]
+    target_dates = data["next_month"]
 
     meta = {
         "task": "excedencia futura de DBO5 sobre el umbral",
@@ -206,5 +236,6 @@ def build(
         "stations": int(groups.nunique()),
         "period": [dates.min().isoformat(), dates.max().isoformat()],
         "excluded_features": [c for c in pivot.columns if c not in features and c not in ("station_id", "station_code", "month")],
+        "split_cutoff": split_cutoff.isoformat() if split_cutoff is not None else None,
     }
-    return Dataset(X=X, y=y, groups=groups, dates=dates, meta=meta)
+    return Dataset(X=X, y=y, groups=groups, dates=dates, target_dates=target_dates, meta=meta)

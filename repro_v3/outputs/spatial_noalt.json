@@ -1,0 +1,158 @@
+{
+  "syn": {
+    "folds": [
+      {
+        "fold": 1,
+        "pos": 10,
+        "Persistencia": 0.2311,
+        "LR": 0.1605,
+        "RF": 0.2903,
+        "XGB": 0.1773,
+        "Voting": 0.192
+      },
+      {
+        "fold": 2,
+        "pos": 9,
+        "Persistencia": 0.4515,
+        "LR": 0.4514,
+        "RF": 0.2346,
+        "XGB": 0.2269,
+        "Voting": 0.2644
+      },
+      {
+        "fold": 3,
+        "pos": 37,
+        "Persistencia": 0.8339,
+        "LR": 0.8266,
+        "RF": 0.6894,
+        "XGB": 0.6863,
+        "Voting": 0.7218
+      },
+      {
+        "fold": 4,
+        "pos": 29,
+        "Persistencia": 0.5109,
+        "LR": 0.4628,
+        "RF": 0.41,
+        "XGB": 0.4279,
+        "Voting": 0.4253
+      },
+      {
+        "fold": 5,
+        "pos": 10,
+        "Persistencia": 0.3567,
+        "LR": 0.2224,
+        "RF": 0.3171,
+        "XGB": 0.2911,
+        "Voting": 0.2898
+      }
+    ],
+    "summary": {
+      "Persistencia": {
+        "mean": 0.4768,
+        "std": 0.2259,
+        "folds": 5
+      },
+      "LR": {
+        "mean": 0.4247,
+        "std": 0.2619,
+        "folds": 5
+      },
+      "RF": {
+        "mean": 0.3883,
+        "std": 0.1799,
+        "folds": 5
+      },
+      "XGB": {
+        "mean": 0.3619,
+        "std": 0.2043,
+        "folds": 5
+      },
+      "Voting": {
+        "mean": 0.3787,
+        "std": 0.2096,
+        "folds": 5
+      }
+    },
+    "n_splits": 5,
+    "method": "GroupKFold(grupos=estación)"
+  },
+  "gem": {
+    "folds": [
+      {
+        "fold": 1,
+        "pos": 97,
+        "Persistencia": 0.6111,
+        "LR": 0.6094,
+        "RF": 0.5949,
+        "XGB": 0.6093,
+        "Voting": 0.6155
+      },
+      {
+        "fold": 2,
+        "pos": 48,
+        "Persistencia": 0.4359,
+        "LR": 0.4546,
+        "RF": 0.4965,
+        "XGB": 0.5215,
+        "Voting": 0.493
+      },
+      {
+        "fold": 3,
+        "pos": 70,
+        "Persistencia": 0.4899,
+        "LR": 0.4832,
+        "RF": 0.4939,
+        "XGB": 0.5134,
+        "Voting": 0.5141
+      },
+      {
+        "fold": 4,
+        "pos": 105,
+        "Persistencia": 0.5603,
+        "LR": 0.6235,
+        "RF": 0.6079,
+        "XGB": 0.6307,
+        "Voting": 0.6301
+      },
+      {
+        "fold": 5,
+        "pos": 60,
+        "Persistencia": 0.2055,
+        "LR": 0.2342,
+        "RF": 0.2447,
+        "XGB": 0.255,
+        "Voting": 0.2508
+      }
+    ],
+    "summary": {
+      "Persistencia": {
+        "mean": 0.4605,
+        "std": 0.1574,
+        "folds": 5
+      },
+      "LR": {
+        "mean": 0.481,
+        "std": 0.1569,
+        "folds": 5
+      },
+      "RF": {
+        "mean": 0.4876,
+        "std": 0.1459,
+        "folds": 5
+      },
+      "XGB": {
+        "mean": 0.506,
+        "std": 0.1496,
+        "folds": 5
+      },
+      "Voting": {
+        "mean": 0.5007,
+        "std": 0.1522,
+        "folds": 5
+      }
+    },
+    "n_splits": 5,
+    "method": "GroupKFold(grupos=estación)"
+  }
+}

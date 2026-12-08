@@ -1,0 +1,50 @@
+{
+  "protocol": "limpio v3, Optuna 30 ensayos, corte 2020-01-01",
+  "results": [
+    {
+      "threshold": 4.0,
+      "n_test": 1633,
+      "positives": 208,
+      "prevalence": 0.1274,
+      "ap_xgb": 0.6787,
+      "ap_persistence": 0.6385,
+      "diff_punctual": 0.0402,
+      "diff_bootstrap_mean": 0.0412,
+      "diff_ci": [
+        -0.0025,
+        0.093
+      ],
+      "xgb_params": {
+        "n_estimators": 145,
+        "max_depth": 3,
+        "learning_rate": 0.017826169967212896,
+        "subsample": 0.6133958185131444,
+        "colsample_bytree": 0.6170233223278726,
+        "min_child_weight": 2
+      }
+    },
+    {
+      "threshold": 6.0,
+      "n_test": 1633,
+      "positives": 107,
+      "prevalence": 0.0655,
+      "ap_xgb": 0.4925,
+      "ap_persistence": 0.4418,
+      "diff_punctual": 0.0507,
+      "diff_bootstrap_mean": 0.0462,
+      "diff_ci": [
+        -0.0411,
+        0.1076
+      ],
+      "xgb_params": {
+        "n_estimators": 136,
+        "max_depth": 7,
+        "learning_rate": 0.018671889578476573,
+        "subsample": 0.9704059932668424,
+        "colsample_bytree": 0.9510130764488394,
+        "min_child_weight": 10
+      }
+    }
+  ],
+  "nota": "el umbral de 5 mg/L del manuscrito se contrasta con 4 y 6 mg/L re-ajustando los modelos"
+}

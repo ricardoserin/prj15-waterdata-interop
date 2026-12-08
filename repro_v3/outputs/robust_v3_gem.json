@@ -1,0 +1,91 @@
+{
+  "rolling": [
+    {
+      "year": 2017,
+      "pos": 41,
+      "Persistencia": 0.4736,
+      "LR": 0.544,
+      "RF": 0.409,
+      "XGB": 0.4882,
+      "Voting": 0.4647
+    },
+    {
+      "year": 2018,
+      "pos": 30,
+      "Persistencia": 0.5553,
+      "LR": 0.664,
+      "RF": 0.5338,
+      "XGB": 0.5359,
+      "Voting": 0.5459
+    },
+    {
+      "year": 2019,
+      "pos": 33,
+      "Persistencia": 0.5004,
+      "LR": 0.5241,
+      "RF": 0.4914,
+      "XGB": 0.5102,
+      "Voting": 0.4851
+    },
+    {
+      "year": 2021,
+      "pos": 68,
+      "Persistencia": 0.6095,
+      "LR": 0.6503,
+      "RF": 0.6082,
+      "XGB": 0.6895,
+      "Voting": 0.6387
+    },
+    {
+      "year": 2022,
+      "pos": 44,
+      "Persistencia": 0.5373,
+      "LR": 0.5076,
+      "RF": 0.4989,
+      "XGB": 0.5721,
+      "Voting": 0.5044
+    },
+    {
+      "year": 2023,
+      "pos": 37,
+      "Persistencia": 0.498,
+      "LR": 0.5031,
+      "RF": 0.4897,
+      "XGB": 0.5901,
+      "Voting": 0.5466
+    }
+  ],
+  "summary": {
+    "Persistencia": {
+      "mean": 0.529,
+      "std": 0.0492,
+      "mean_rank": 3.0
+    },
+    "LR": {
+      "mean": 0.5655,
+      "std": 0.0725,
+      "mean_rank": 1.83
+    },
+    "RF": {
+      "mean": 0.5052,
+      "std": 0.065,
+      "mean_rank": 4.83
+    },
+    "XGB": {
+      "mean": 0.5643,
+      "std": 0.072,
+      "mean_rank": 1.83
+    },
+    "Voting": {
+      "mean": 0.5309,
+      "std": 0.0621,
+      "mean_rank": 3.5
+    },
+    "friedman": {
+      "chi2": 15.2,
+      "p": 0.0043,
+      "years": 6,
+      "models": 5
+    }
+  }
+}
