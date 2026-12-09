@@ -21,7 +21,7 @@ scipy==1.18.1
 scikit-learn>=1.7,<2
 xgboost>=3,<4
 lightgbm>=4,<5
-shap>=0.48
+shap==0.54.1
 
 # H5 · informes PDF/DOCX
 matplotlib>=3.9,<4
