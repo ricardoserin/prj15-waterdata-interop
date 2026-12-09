@@ -1,0 +1,147 @@
+{
+  "models": {
+    "Regresión logística": {
+      "average_precision": 0.5628,
+      "roc_auc": 0.9342,
+      "brier": 0.1156,
+      "tp": 133,
+      "fp": 187,
+      "fn": 16,
+      "tn": 1297,
+      "recall": 0.8926,
+      "specificity": 0.874,
+      "f1": 0.5672,
+      "balanced_accuracy": 0.8833
+    },
+    "Random Forest": {
+      "average_precision": 0.5675,
+      "roc_auc": 0.9272,
+      "brier": 0.0666,
+      "tp": 118,
+      "fp": 117,
+      "fn": 31,
+      "tn": 1367,
+      "recall": 0.7919,
+      "specificity": 0.9212,
+      "f1": 0.6146,
+      "balanced_accuracy": 0.8566
+    },
+    "XGBoost": {
+      "average_precision": 0.6274,
+      "roc_auc": 0.9359,
+      "brier": 0.1021,
+      "tp": 136,
+      "fp": 210,
+      "fn": 13,
+      "tn": 1274,
+      "recall": 0.9128,
+      "specificity": 0.8585,
+      "f1": 0.5495,
+      "balanced_accuracy": 0.8856
+    },
+    "LightGBM": {
+      "average_precision": 0.5587,
+      "roc_auc": 0.9069,
+      "brier": 0.067,
+      "tp": 99,
+      "fp": 88,
+      "fn": 50,
+      "tn": 1396,
+      "recall": 0.6644,
+      "specificity": 0.9407,
+      "f1": 0.5893,
+      "balanced_accuracy": 0.8026
+    },
+    "SVM": {
+      "average_precision": 0.3769,
+      "roc_auc": 0.8898,
+      "brier": 0.0666,
+      "tp": 1,
+      "fp": 4,
+      "fn": 148,
+      "tn": 1480,
+      "recall": 0.0067,
+      "specificity": 0.9973,
+      "f1": 0.013,
+      "balanced_accuracy": 0.502
+    },
+    "MLP": {
+      "average_precision": 0.4444,
+      "roc_auc": 0.8401,
+      "brier": 0.072,
+      "tp": 8,
+      "fp": 2,
+      "fn": 141,
+      "tn": 1482,
+      "recall": 0.0537,
+      "specificity": 0.9987,
+      "f1": 0.1006,
+      "balanced_accuracy": 0.5262
+    },
+    "Híbrido A · soft voting": {
+      "average_precision": 0.5971,
+      "roc_auc": 0.934,
+      "brier": 0.0622,
+      "tp": 113,
+      "fp": 103,
+      "fn": 36,
+      "tn": 1381,
+      "recall": 0.7584,
+      "specificity": 0.9306,
+      "f1": 0.6192,
+      "balanced_accuracy": 0.8445
+    },
+    "Híbrido B · stacking": {
+      "average_precision": 0.5018,
+      "roc_auc": 0.9293,
+      "brier": 0.1125,
+      "tp": 136,
+      "fp": 218,
+      "fn": 13,
+      "tn": 1266,
+      "recall": 0.9128,
+      "specificity": 0.8531,
+      "f1": 0.5408,
+      "balanced_accuracy": 0.8829
+    }
+  },
+  "pairs": {
+    "XGBoost vs Regresión logística": {
+      "mean": 0.0645,
+      "ci": [
+        0.0279,
+        0.102
+      ]
+    },
+    "XGBoost vs Random Forest": {
+      "mean": 0.0528,
+      "ci": [
+        0.0149,
+        0.0876
+      ]
+    },
+    "XGBoost vs Persistencia": {
+      "mean": 0.0731,
+      "ci": [
+        0.0391,
+        0.116
+      ]
+    }
+  },
+  "mcnemar_xgb_lr": {
+    "a_only_correct": 12,
+    "b_only_correct": 32,
+    "p_value": 0.0037,
+    "n_discordant": 44
+  },
+  "delong_xgb_rf": {
+    "auc_a": 0.9359,
+    "auc_b": 0.9272,
+    "difference": 0.0087,
+    "ci_low": 0.0027,
+    "ci_high": 0.0147,
+    "z": 2.864,
+    "p_value": 0.0042,
+    "n": 1633
+  }
+}

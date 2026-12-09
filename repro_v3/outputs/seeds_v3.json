@@ -10,9 +10,9 @@
         "colsample_bytree": 0.6115096488485743,
         "min_child_weight": 10
       },
-      "ap": 0.4994,
-      "auc": 0.9132,
-      "brier": 0.1053
+      "ap": 0.4846,
+      "auc": 0.9106,
+      "brier": 0.1049
     },
     {
       "seed": 20251108,
@@ -24,9 +24,9 @@
         "colsample_bytree": 0.8821329460411752,
         "min_child_weight": 9
       },
-      "ap": 0.4938,
-      "auc": 0.9101,
-      "brier": 0.1074
+      "ap": 0.5021,
+      "auc": 0.9108,
+      "brier": 0.1064
     },
     {
       "seed": 20251109,
@@ -38,9 +38,9 @@
         "colsample_bytree": 0.6917577979009669,
         "min_child_weight": 4
       },
-      "ap": 0.5183,
-      "auc": 0.9073,
-      "brier": 0.1033
+      "ap": 0.4994,
+      "auc": 0.9059,
+      "brier": 0.1034
     }
   ],
   "gem": [
@@ -54,9 +54,9 @@
         "colsample_bytree": 0.6878925506884935,
         "min_child_weight": 6
       },
-      "ap": 0.6337,
-      "auc": 0.9327,
-      "brier": 0.1002
+      "ap": 0.6274,
+      "auc": 0.9359,
+      "brier": 0.1021
     },
     {
       "seed": 20251108,
@@ -68,9 +68,9 @@
         "colsample_bytree": 0.9522519223134377,
         "min_child_weight": 10
       },
-      "ap": 0.6242,
-      "auc": 0.9256,
-      "brier": 0.0947
+      "ap": 0.6222,
+      "auc": 0.9254,
+      "brier": 0.0949
     },
     {
       "seed": 20251109,
@@ -82,8 +82,8 @@
         "colsample_bytree": 0.943450471924096,
         "min_child_weight": 10
       },
-      "ap": 0.6202,
-      "auc": 0.9235,
+      "ap": 0.622,
+      "auc": 0.9246,
       "brier": 0.0942
     }
   ]

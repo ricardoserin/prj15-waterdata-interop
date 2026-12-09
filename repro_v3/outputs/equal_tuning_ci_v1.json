@@ -1,0 +1,96 @@
+{
+  "syn": {
+    "LR": {
+      "ap_model": 0.5959,
+      "ap_xgb": 0.4846,
+      "diff_puntual": -0.1113,
+      "diff_ci": [
+        -0.1421,
+        -0.005
+      ]
+    },
+    "RF": {
+      "ap_model": 0.4722,
+      "ap_xgb": 0.4846,
+      "diff_puntual": 0.0124,
+      "diff_ci": [
+        -0.036,
+        0.0505
+      ]
+    },
+    "LGBM": {
+      "ap_model": 0.448,
+      "ap_xgb": 0.4846,
+      "diff_puntual": 0.0366,
+      "diff_ci": [
+        -0.0513,
+        0.111
+      ]
+    },
+    "SVM": {
+      "ap_model": 0.5976,
+      "ap_xgb": 0.4846,
+      "diff_puntual": -0.113,
+      "diff_ci": [
+        -0.1426,
+        -0.0205
+      ]
+    },
+    "MLP": {
+      "ap_model": 0.4655,
+      "ap_xgb": 0.4846,
+      "diff_puntual": 0.0191,
+      "diff_ci": [
+        -0.0067,
+        0.1639
+      ]
+    }
+  },
+  "gem": {
+    "LR": {
+      "ap_model": 0.5547,
+      "ap_xgb": 0.6274,
+      "diff_puntual": 0.0727,
+      "diff_ci": [
+        0.0324,
+        0.1122
+      ]
+    },
+    "RF": {
+      "ap_model": 0.5883,
+      "ap_xgb": 0.6274,
+      "diff_puntual": 0.0392,
+      "diff_ci": [
+        -0.0019,
+        0.078
+      ]
+    },
+    "LGBM": {
+      "ap_model": 0.5369,
+      "ap_xgb": 0.6274,
+      "diff_puntual": 0.0906,
+      "diff_ci": [
+        0.0428,
+        0.1326
+      ]
+    },
+    "SVM": {
+      "ap_model": 0.5873,
+      "ap_xgb": 0.6274,
+      "diff_puntual": 0.0401,
+      "diff_ci": [
+        -0.0111,
+        0.0988
+      ]
+    },
+    "MLP": {
+      "ap_model": 0.6244,
+      "ap_xgb": 0.6274,
+      "diff_puntual": 0.003,
+      "diff_ci": [
+        -0.0193,
+        0.0303
+      ]
+    }
+  }
+}
