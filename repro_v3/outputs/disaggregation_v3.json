@@ -1,0 +1,70 @@
+{
+  "syn": {
+    "horizon_1m": {
+      "ap": 0.5127,
+      "n": 222,
+      "pos": 28
+    },
+    "horizon_2m": {
+      "ap": null,
+      "n": 11,
+      "pos": 0
+    },
+    "calibration": {
+      "brier_raw": 0.1053,
+      "brier_isotonic": 0.0784,
+      "ap_raw": 0.4994,
+      "ap_isotonic": 0.4759
+    }
+  },
+  "gem": {
+    "horizon_1m": {
+      "ap": 0.6345,
+      "n": 1592,
+      "pos": 149
+    },
+    "horizon_2m": {
+      "ap": null,
+      "n": 41,
+      "pos": 0
+    },
+    "basins": {
+      "sin atributo": {
+        "ap": 0.0625,
+        "n": 294,
+        "pos": 1
+      },
+      "NERETVA": {
+        "ap": null,
+        "n": 61,
+        "pos": 0
+      },
+      "DANUBE": {
+        "ap": 0.6402,
+        "n": 1089,
+        "pos": 148
+      },
+      "DRAGONJA": {
+        "ap": null,
+        "n": 30,
+        "pos": 0
+      },
+      "CETINA": {
+        "ap": null,
+        "n": 92,
+        "pos": 0
+      },
+      "KRKA": {
+        "ap": null,
+        "n": 67,
+        "pos": 0
+      }
+    },
+    "calibration": {
+      "brier_raw": 0.1002,
+      "brier_isotonic": 0.0554,
+      "ap_raw": 0.6337,
+      "ap_isotonic": 0.5797
+    }
+  }
+}

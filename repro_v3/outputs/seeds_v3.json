@@ -1,0 +1,90 @@
+{
+  "syn": [
+    {
+      "seed": 20251107,
+      "params": {
+        "n_estimators": 153,
+        "max_depth": 5,
+        "learning_rate": 0.013695786478393677,
+        "subsample": 0.679319481313443,
+        "colsample_bytree": 0.6115096488485743,
+        "min_child_weight": 10
+      },
+      "ap": 0.4994,
+      "auc": 0.9132,
+      "brier": 0.1053
+    },
+    {
+      "seed": 20251108,
+      "params": {
+        "n_estimators": 116,
+        "max_depth": 7,
+        "learning_rate": 0.012337712568527198,
+        "subsample": 0.7977972474170654,
+        "colsample_bytree": 0.8821329460411752,
+        "min_child_weight": 9
+      },
+      "ap": 0.4938,
+      "auc": 0.9101,
+      "brier": 0.1074
+    },
+    {
+      "seed": 20251109,
+      "params": {
+        "n_estimators": 113,
+        "max_depth": 8,
+        "learning_rate": 0.010083194422893666,
+        "subsample": 0.6651677028086918,
+        "colsample_bytree": 0.6917577979009669,
+        "min_child_weight": 4
+      },
+      "ap": 0.5183,
+      "auc": 0.9073,
+      "brier": 0.1033
+    }
+  ],
+  "gem": [
+    {
+      "seed": 20251107,
+      "params": {
+        "n_estimators": 101,
+        "max_depth": 3,
+        "learning_rate": 0.028492330938256635,
+        "subsample": 0.6372929502104786,
+        "colsample_bytree": 0.6878925506884935,
+        "min_child_weight": 6
+      },
+      "ap": 0.6337,
+      "auc": 0.9327,
+      "brier": 0.1002
+    },
+    {
+      "seed": 20251108,
+      "params": {
+        "n_estimators": 188,
+        "max_depth": 8,
+        "learning_rate": 0.011605744043592619,
+        "subsample": 0.6254454134624794,
+        "colsample_bytree": 0.9522519223134377,
+        "min_child_weight": 10
+      },
+      "ap": 0.6242,
+      "auc": 0.9256,
+      "brier": 0.0947
+    },
+    {
+      "seed": 20251109,
+      "params": {
+        "n_estimators": 160,
+        "max_depth": 7,
+        "learning_rate": 0.013639007148453654,
+        "subsample": 0.6220590760789139,
+        "colsample_bytree": 0.943450471924096,
+        "min_child_weight": 10
+      },
+      "ap": 0.6202,
+      "auc": 0.9235,
+      "brier": 0.0942
+    }
+  ]
+}
