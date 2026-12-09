@@ -1,0 +1,14 @@
+{
+  "pipeline": "analista con pandas (sin convenciones por fuente, sin linaje)",
+  "filas_aceptadas": 8762,
+  "filas_perdidas": 3829,
+  "valor_correcto": 97.27,
+  "fecha_correcta": 79.08,
+  "hora_utc_correcta": 53.41,
+  "valor_y_fecha_correctos_universo_canonico": 53.21,
+  "duplicados_conservados": 125,
+  "tiempo_segundos": 4.887,
+  "linaje": "ninguno",
+  "plataforma_inicial": 86.1,
+  "plataforma_corregida": 100.0
+}
