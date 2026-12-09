@@ -20,9 +20,8 @@ sys.path.insert(0, "/repo/backend")
 from app.db.session import SessionLocal
 from app.ingest import service
 from app.models.auth import Role, User
-from app.models.catalog import Dataset, DatasetVersion, Source
+from app.models.catalog import Dataset, DatasetVersion, Observation, Source
 from app.models.ingest import IngestBatch
-from app.models.observation import Observation
 
 CSV_A = "/repo/fon08_input/formato_A.csv"
 MAPPING_A = {
